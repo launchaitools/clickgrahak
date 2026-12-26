@@ -4,9 +4,34 @@
   var cfg = window.CLICKGRAHAK_CONFIG || {};
   var dictAll = window.CLICKGRAHAK_I18N || {};
 
-  var SUPPORTED_LANGS = ["mr", "hi", "en"];
-  var DEFAULT_LANG = SUPPORTED_LANGS.indexOf(cfg.DEFAULT_LANG) !== -1 ? cfg.DEFAULT_LANG : "mr";
+  var SUPPORTED_LANGS = ["en", "mr", "hi"];
+  var DEFAULT_LANG = SUPPORTED_LANGS.indexOf(cfg.DEFAULT_LANG) !== -1 ? cfg.DEFAULT_LANG : "en";
   var STORAGE_KEY = "clickgrahak_lang";
+
+  // Safe returning-visitor redirect ONLY on root / (never traps bots/crawlers!)
+  (function handleRootRedirect() {
+    var path = window.location.pathname || "/";
+    if (path !== "/" && path !== "/index.html") return;
+    var params = new URLSearchParams(window.location.search);
+    if (params.get("lang") || params.get("stay") || params.get("form") || params.get("template") || params.get("source")) {
+      var qLang = params.get("lang");
+      if (qLang && SUPPORTED_LANGS.indexOf(qLang) !== -1) {
+        try { window.localStorage.setItem(STORAGE_KEY, qLang); } catch (_) {}
+      }
+      return;
+    }
+    var ua = navigator.userAgent || "";
+    if (/bot|crawl|spider|slurp|mediapartners|facebookexternalhit|bingpreview|duckduckbot|yandex|baiduspider/i.test(ua)) {
+      return;
+    }
+    var saved = null;
+    try { saved = window.localStorage.getItem(STORAGE_KEY); } catch (_) {}
+    if (saved === "mr") {
+      window.location.replace("/mr/" + window.location.hash);
+    } else if (saved === "hi") {
+      window.location.replace("/hi/" + window.location.hash);
+    }
+  })();
 
   var currentLang = detectInitialLang();
   var currentBiz = "hospital";
@@ -34,14 +59,15 @@
   }
 
   function detectInitialLang() {
+    // Prefer static page's declared <html lang="..."> so / = en, /mr/ = mr, /hi/ = hi always match!
+    var docLang = String(document.documentElement.getAttribute("lang") || "").toLowerCase();
+    if (SUPPORTED_LANGS.indexOf(docLang) !== -1) {
+      return docLang;
+    }
     var params = new URLSearchParams(window.location.search);
     var urlLang = params.get("lang");
     if (urlLang && SUPPORTED_LANGS.indexOf(urlLang) !== -1) {
       return urlLang;
-    }
-    var saved = safeGetStorage(STORAGE_KEY);
-    if (saved && SUPPORTED_LANGS.indexOf(saved) !== -1) {
-      return saved;
     }
     return DEFAULT_LANG;
   }
@@ -511,6 +537,17 @@
   }
 
   function setupLanguageSwitcher() {
+    // Real SEO language URL links: save visitor preference when clicking
+    document.querySelectorAll("[data-lang-link]").forEach(function (link) {
+      link.addEventListener("click", function () {
+        var next = link.getAttribute("data-lang-link");
+        if (SUPPORTED_LANGS.indexOf(next) !== -1) {
+          safeSetStorage(STORAGE_KEY, next);
+        }
+      });
+    });
+
+    // Fallback button switcher if present
     document.querySelectorAll("[data-lang-btn]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         var next = btn.getAttribute("data-lang-btn");
@@ -673,6 +710,7 @@
 
   function setupTallyEmbed() {
     var wrap = document.getElementById("tally-embed-container");
+    var promptBox = document.getElementById("tally-prompt-box");
     var fallback = document.getElementById("enquiry-fallback");
     var iframe = document.getElementById("tally-iframe");
     var extLink = document.getElementById("tally-external-link");
@@ -690,16 +728,15 @@
     }
     var templateParam = urlTemplate || rawTplFromSource;
 
-    var activeType = "health";
+    var initialType = "";
     if (urlForm && Object.prototype.hasOwnProperty.call(formsMap, urlForm)) {
-      activeType = urlForm;
+      initialType = urlForm;
     } else if (templateParam) {
-      activeType = inferFormTypeFromTemplate(templateParam);
+      initialType = inferFormTypeFromTemplate(templateParam);
     }
 
     function loadForm(type) {
       if (!Object.prototype.hasOwnProperty.call(formsMap, type)) type = "health";
-      activeType = type;
 
       tabs.forEach(function (tab) {
         var selected = tab.getAttribute("data-form-type") === type;
@@ -712,6 +749,7 @@
       var formId = extractTallyIdFromUrl(shareUrl);
       if (!formId) {
         wrap.hidden = true;
+        if (promptBox) promptBox.hidden = true;
         if (fallback) fallback.hidden = false;
         return;
       }
@@ -735,6 +773,7 @@
       iframe.style.height = (Number(cfg.TALLY_EMBED_HEIGHT) || 760) + "px";
       if (extLink) extLink.href = shareUrl;
 
+      if (promptBox) promptBox.hidden = true;
       wrap.hidden = false;
       // Always keep Call/WhatsApp fallback visible below the form
       if (fallback) fallback.hidden = false;
@@ -757,7 +796,19 @@
       });
     });
 
-    loadForm(activeType);
+    // Only auto-load Tally iframe when coming from a specific template/form URL param;
+    // otherwise wait until the visitor chooses one of the 3 crawlable business-type buttons.
+    if (initialType) {
+      loadForm(initialType);
+    } else {
+      tabs.forEach(function (tab) {
+        tab.setAttribute("aria-selected", "false");
+        tab.setAttribute("tabindex", "0");
+      });
+      wrap.hidden = true;
+      if (promptBox) promptBox.hidden = false;
+      if (fallback) fallback.hidden = false;
+    }
   }
 
   /* ---- Vanilla Motion System (lightweight, prefers-reduced-motion aware) ---- */

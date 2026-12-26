@@ -1,12 +1,12 @@
 {
   "name": "ClickGrahak",
   "short_name": "ClickGrahak",
-  "description": "एक Click, थेट ग्राहक — Business Website, SEO, GEO & WhatsApp across Maharashtra.",
+  "description": "One click, direct customer — Hospital, clinic, pharmacy & business websites, SEO, GEO and WhatsApp across Maharashtra.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0b6b3a",
   "theme_color": "#0b6b3a",
-  "lang": "mr",
+  "lang": "en",
   "icons": [
     {
       "src": "assets/icon-192.png",

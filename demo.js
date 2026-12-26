@@ -43,16 +43,12 @@
   }
 
   function detectLang() {
+    var docLang = String(document.documentElement.getAttribute("lang") || "").toLowerCase();
+    if (SUPPORTED_LANGS.indexOf(docLang) !== -1) return docLang;
     var params = new URLSearchParams(window.location.search);
     var q = params.get("lang");
     if (q && SUPPORTED_LANGS.indexOf(q) !== -1) return q;
-    try {
-      var saved = window.localStorage.getItem(STORAGE_KEY);
-      if (saved && SUPPORTED_LANGS.indexOf(saved) !== -1) return saved;
-    } catch (_) {
-      // Ignore storage restrictions
-    }
-    return cfg.DEFAULT_LANG && SUPPORTED_LANGS.indexOf(cfg.DEFAULT_LANG) !== -1 ? cfg.DEFAULT_LANG : "mr";
+    return cfg.DEFAULT_LANG && SUPPORTED_LANGS.indexOf(cfg.DEFAULT_LANG) !== -1 ? cfg.DEFAULT_LANG : "en";
   }
 
   function saveLang(lang) {
@@ -513,7 +509,8 @@
     );
     var powered = el("span", "pv-powered-badge");
     var pImg = document.createElement("img");
-    pImg.src = "assets/logo-mark.svg";
+    var rootPrefix = document.body.getAttribute("data-root") || "";
+    pImg.src = rootPrefix + "assets/logo-mark.svg";
     pImg.alt = "";
     pImg.width = 18;
     pImg.height = 18;
@@ -743,7 +740,13 @@
       });
     }
 
-    // Language switch buttons
+    // Language switch links (real SEO URLs) & buttons
+    document.querySelectorAll("[data-lang-link]").forEach(function (link) {
+      link.addEventListener("click", function () {
+        var next = link.getAttribute("data-lang-link");
+        if (SUPPORTED_LANGS.indexOf(next) !== -1) saveLang(next);
+      });
+    });
     document.querySelectorAll("[data-lang-btn]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         var next = btn.getAttribute("data-lang-btn");

@@ -35,7 +35,7 @@ window.CLICKGRAHAK_I18N = {
       eyebrow: "संपूर्ण महाराष्ट्रात सेवा • आधी पाहा, मग ठरवा",
       headline: "तुमच्या व्यवसायाची website, Google आणि AI search वर दिसेल अशी",
       subhead: "ग्राहक Google वर शोधतो — ज्याचं नाव, दरपत्रक, वेळा आणि फोन नंबर स्पष्ट दिसतो, त्यालाच call जातो. आम्ही तुमचा व्यवसाय ऑनलाईन स्पष्ट दिसण्यासाठी आणि थेट कॉल / WhatsApp सुरू करण्यासाठी मदत करतो.",
-      offerBadge: "Free Demo Preview — See first, decide later",
+      offerBadge: "Free Demo Preview — आधी पाहा, मग ठरवा",
       primaryCta: "तुमची website स्वतः पाहा",
       freeDemoCta: "Free Demo घ्या",
       whatsappCta: "WhatsApp वर बोला",
@@ -407,11 +407,11 @@ window.CLICKGRAHAK_I18N = {
           name: "Starter Compliance",
           price: "₹9,999",
           care: "देखभाल ₹3,999 / वर्ष (12 लहान बदल)",
-          note: "लहान व्यवसाय व आवश्यक माहितीसाठी",
+          note: "लहान क्लिनिक, लॅब व आवश्यक माहितीसाठी",
           features: [
-            "मोबाईल-फ्रेंडली व्यवसाय website",
-            "नाव, पत्ता, वेळा, सेवा व माहिती",
-            "साधं WhatsApp button (wa.me) मोफत",
+            "मोबाईल-फ्रेंडली क्लिनिक / लॅब / व्यवसाय website",
+            "त्रिभाषिक दरपत्रक (मराठी / हिंदी / English)",
+            "डॉक्टर/मालक माहिती, वेळा, पत्ता व साधं WhatsApp button (wa.me) मोफत",
             "देखभाल: 12 लहान बदल/वर्ष (मोठे नाहीत)"
           ]
         },
@@ -631,7 +631,7 @@ window.CLICKGRAHAK_I18N = {
         },
         {
           title: "6. इतर संकेतस्थळे व बदल",
-          body: "या वेबसाईटवर आमच्या Live projects चे दुवे आहेत; त्या बाहेरील वेबसाईटची गोपनीयता धोरणे वेगळी असू शकतात. आवश्यकता असल्यास हे गोपनीयता धोरण वेळोवेळी अद्ययावत केले जाईल."
+          body: "या website वर आमच्या Live projects चे दुवे आहेत; त्या बाहेरील website ची गोपनीयता धोरणे वेगळी असू शकतात. आवश्यकता असल्यास हे गोपनीयता धोरण वेळोवेळी अद्ययावत केले जाईल."
         }
       ]
     }
@@ -1039,11 +1039,11 @@ window.CLICKGRAHAK_I18N = {
           name: "Starter Compliance",
           price: "₹9,999",
           care: "देखभाल ₹3,999 / वर्ष (12 छोटे बदलाव)",
-          note: "छोटे व्यवसाय और ज़रूरी जानकारी के लिए",
+          note: "छोटे क्लिनिक, लैब व ज़रूरी जानकारी के लिए",
           features: [
-            "मोबाइल-फ्रेंडली व्यवसाय website",
-            "नाम, पता, समय, सेवाएं व जानकारी",
-            "सादा WhatsApp button (wa.me) मुफ़्त",
+            "मोबाइल-फ्रेंडली क्लिनिक / लैब / व्यवसाय website",
+            "त्रिभाषी रेट चार्ट (मराठी / हिंदी / English)",
+            "डॉक्टर/मालिक जानकारी, समय, पता व सादा WhatsApp button (wa.me) मुफ़्त",
             "देखभाल: 12 छोटे बदलाव/वर्ष (बड़े नहीं)"
           ]
         },
@@ -1271,13 +1271,14 @@ window.CLICKGRAHAK_I18N = {
 
   en: {
     meta: {
-      homeTitle: "ClickGrahak — एक Click, थेट ग्राहक | Business Website, SEO, GEO & WhatsApp across Maharashtra",
-      homeDesc: "Business websites, Google Business Profile, SEO, GEO and WhatsApp enquiry setup for hospitals, clinics, pharmacies, dairies and shops anywhere in Maharashtra. Try 12 ready demo templates. Call/WhatsApp: +91 8698615947.",
+      homeTitle: "ClickGrahak — Hospital, Clinic, Pharmacy & Business Website Design in Maharashtra",
+      homeDesc: "Hospital website, clinic website, pharmacy website, website design Maharashtra, local SEO, GEO and WhatsApp enquiry setup. Online delivery across Maharashtra. Call 8698615947.",
       privacyTitle: "Privacy Policy — ClickGrahak",
       privacyDesc: "What enquiry data ClickGrahak collects, why it is used, where it is stored, and how to request deletion."
     },
     brand: {
       tagline: "एक Click, थेट ग्राहक.",
+      taglineEn: "One click, direct customer.",
       descriptor: "Business Website • SEO • GEO • WhatsApp",
       serviceArea: "Service across Maharashtra"
     },
@@ -1671,11 +1672,11 @@ window.CLICKGRAHAK_I18N = {
           name: "Starter Compliance",
           price: "₹9,999",
           care: "Care ₹3,999 / yr (12 minor changes)",
-          note: "For small businesses needing a clean online base",
+          note: "For small clinics, labs & local businesses needing essential online details",
           features: [
-            "Mobile-friendly business website",
-            "Name, address, timings & services",
-            "Simple WhatsApp button (wa.me) included free",
+            "Mobile-friendly clinic / lab / business website",
+            "Trilingual rate chart (Marathi / Hindi / English)",
+            "Doctor/owner info, timings, address & free WhatsApp button (wa.me)",
             "Care: 12 minor changes/yr (no major)"
           ]
         },

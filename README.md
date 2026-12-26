@@ -1,63 +1,52 @@
 # ClickGrahak Website
 
-**एक Click, थेट ग्राहक.**  
+**एक Click, थेट ग्राहक.** (One click, direct customer.)  
 Business Website • SEO • GEO • WhatsApp
 
-संपूर्ण महाराष्ट्रातील हॉस्पिटल, क्लिनिक, फार्मसी, डेअरी आणि दुकानांसाठी मराठी-प्रथम portfolio, pricing, Template Demo Builder आणि चौकशी (lead generation) वेबसाईट.
+English-first static multilingual portfolio, pricing, Template Demo Builder, blog (EN + MR), legal pages (EN + MR + HI), and enquiry website for hospitals, clinics, pharmacies, dairies and shops across Maharashtra.
 
-## फाइल रचना
+## File Structure (English-First Static URLs)
 
-- `index.html` — मुख्य लँडिंग पेज (मराठी-प्रथम, संपूर्ण मराठी / हिंदी / इंग्रजी भाषा बदल, दर, WhatsApp API add-on, 8 प्रकल्प, motion effects)
-- `demo.html` — Template Demo Builder (12 तयार templates, filter, live preview, mobile/desktop toggle, फक्त browser मध्ये राहणारे फोटो)
-- `demo.css` — Demo Builder आणि 12 templates साठी स्टाईलशीट
-- `demo-templates.js` — 12 templates चे layout, रंग, sample डेटा आणि तिन्ही भाषेतील UI मजकूर
-- `demo.js` — Demo Builder लॉजिक (offline-capable, FileReader local photo preview, WhatsApp prefilled CTA)
-- `privacy.html` — गोपनीयता धोरण (तिन्ही भाषांमध्ये)
-- `styles.css` — मोबाईल-फर्स्ट स्टाईलशीट (aurora, marquee, spotlight cards, reveal, prefers-reduced-motion)
-- `config.js` — मालकासाठी एकच संपादन फाइल (फोन, WhatsApp, Tally फॉर्म लिंक/ID, पॅकेज दर, WhatsApp API दर, सोशल लिंक)
-- `translations.js` — मराठी (`mr`), हिंदी (`hi`) आणि इंग्रजी (`en`) मजकूर
-- `app.js` — भाषा बदल, व्यवसाय प्रकार निवडक, FAQ accordion, Tally embed, आणि हलके vanilla motion effects
-- `assets/` — लोगो, favicon, OG इमेज आणि 8 project कार्डसाठी preview ग्राफिक्स
-- `robots.txt` — सर्च इंजिनसाठी crawl सूचना
-- `sitemap.xml` — `https://clickgrahak.in/`, `demo.html` आणि `privacy.html` नकाशा
-- `llms.txt` — AI सर्चसाठी संक्षिप्त आणि प्रामाणिक माहिती
-- `docs/tally-google-sheet-setup-marathi.md` — Tally फॉर्म आणि खाजगी Google Sheet जोडणीची पायरी-दर-पायरी मराठी मार्गदर्शिका
+- `/` (`index.html`), `/mr/index.html`, `/hi/index.html` — static homepage per language (EN default)
+- `/demo.html`, `/mr/demo.html`, `/hi/demo.html` — Template Demo Builder (12 templates, browser-only photos, offline-capable)
+- `/privacy.html`, `/terms.html`, `/refund.html`, `/disclaimer.html` (+ `/mr/` and `/hi/`) — legal pages in all 3 languages
+- `/blog/` (`blog/index.html`, EN default) & `/blog/mr/` (`blog/mr/index.html`, MR) — live blog indexes
+- `/blog/en/<slug>.html` & `/blog/<slug>.html` — bilingual blog articles (15 live at launch; 15 queued in `docs/blog-publish-queue.md`)
+- `styles.css`, `demo.css`, `blog/blog.css` — mobile-first styles
+- `config.js` — single place to edit phone, WhatsApp, email, Tally form URLs, prices and notes
+- `translations.js`, `legal-data.js`, `demo-templates.js` — content sources for EN, MR, HI
+- `app.js`, `demo.js`, `blog/blog.js` — language preference redirect on root only (crawler-safe), business preview switcher, FAQ, lazy Tally embed, demo builder, blog search/filter
+- `assets/` — Click C SVG logo, favicons, app icons, OG image (`1200×630`), 8 portfolio graphics
+- `sitemap.xml` (50 live URLs with `hreflang`), `llms.txt` (English-first), `robots.txt`
+- `docs/tally-google-sheet-setup-marathi.md` — Tally + private Google Sheet setup guide
+- `docs/blog-publish-queue.md` — future-dated blog publish schedule
 
-## स्थानिक चाचणी (Local Preview)
-
-Windows वर टर्मिनलमध्ये या फोल्डरमधून खालील कमांड चालवा:
+## Local Preview
 
 ```powershell
 py -m http.server 8000
 ```
 
-नंतर ब्राउझरमध्ये उघडा:
-- मुख्य पेज: `http://localhost:8000`
-- Template Demo Builder: `http://localhost:8000/demo.html`
+Open `http://localhost:8000/` (EN), `http://localhost:8000/mr/` (MR), `http://localhost:8000/hi/` (HI), `http://localhost:8000/demo.html`, or `http://localhost:8000/blog/`.
 
-## मालकासाठी संपादन (Config)
+## Configuration
 
-फ़क्त [config.js](config.js) मध्ये बदल करा:
+Edit only [config.js](config.js):
 
-- `PHONE_DISPLAY` / `PHONE_E164` / `WHATSAPP_NUMBER` — संपर्क क्रमांक
-- `TALLY_FORMS` — तीन प्रकारांसाठी प्रत्यक्ष Tally फॉर्म लिंक्स (`health`, `pharmacy`, `business`)
-- `PACKAGES` — पॅकेज दर (Starter Compliance, Interactive Clinic, Hospital Pro, Pharmacy Order)
-- `WHATSAPP_API` — WhatsApp API utility add-on दर (`setupFee`, `packQty`, `packPrice`)
-- `DELIVERY_NOTE` / `OWNER_NOTE` — ऐच्छिक टिपा
-- `SOCIAL_LINKS` — सोशल खाती तयार झाल्यावर त्यांच्या लिंक्स
+- `DEFAULT_LANG` — `"en"`
+- `PHONE_DISPLAY` / `PHONE_E164` / `WHATSAPP_NUMBER`
+- `OWNER_EMAIL` / `UPDATE_EMAIL`
+- `TALLY_FORMS` (`health`, `pharmacy`, `business`)
+- `PACKAGES` (`starterCompliance`, `interactiveClinic`, `hospitalPro`, `pharmacyOrder`)
+- `WHATSAPP_API` (`setupFee`, `packQty`, `packPrice` — utility/service messages only)
+- `DELIVERY_NOTE` / `OWNER_NOTE` / `SOCIAL_LINKS`
 
-कोणतेही पासवर्ड, API keys किंवा गुप्त माहिती `config.js` मध्ये ठेवू नका.
+Never store passwords, API keys or secrets in `config.js`.
 
-## चौकशी फॉर्म आणि Demo Builder जोडणी
+## Key Principles
 
-- `demo.html` मधील `चौकशी फॉर्मकडे जा` बटण `index.html?source=template:<template-id>#enquiry` या लिंकवर पाठवते.
-- Tally फॉर्म जोडल्यावर हे `source` मूल्य आपोआप hidden field मध्ये पाठवले जाते.
-- सेटअप मार्गदर्शिका: [docs/tally-google-sheet-setup-marathi.md](docs/tally-google-sheet-setup-marathi.md)
-
-## महत्वाची तत्त्वे
-
-- फक्त Free Demo नमुना मोफत आहे; कायमस्वरूपी मोफत वेबसाईटचे आश्वासन नाही.
-- साधं WhatsApp button (`wa.me`) सर्व plans मध्ये मोफत आहे; WhatsApp API add-on वेगळं paid शुल्क असून फक्त **utility / service** संदेशांसाठी आहे.
-- Domain खर्च प्रत्यक्ष व वेगळा; शासकीय शुल्क समाविष्ट नाही; 50% advance / 50% live झाल्यावर.
-- Google किंवा AI सर्चमधील ठराविक ranking किंवा ग्राहकसंख्येची हमी नाही.
-- Template Demo Builder मधील फोटो फक्त अभ्यागताच्या browser मध्ये राहतात — कोणत्याही सर्व्हरवर पाठवले जात नाहीत.
+- Only the Free Demo Preview is free; no promise of a permanently free website.
+- Simple WhatsApp button (`wa.me`) is free in all plans; WhatsApp API add-on is paid extra and for **utility / service** messages only.
+- Domain cost is separate at actuals; government fees excluded; 50% advance / 50% after go-live.
+- No ranking, traffic, or customer-count guarantees.
+- Template Demo Builder photos stay strictly inside the visitor's browser and are never uploaded.

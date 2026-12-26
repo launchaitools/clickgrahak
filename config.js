@@ -11,7 +11,7 @@ window.CLICKGRAHAK_CONFIG = {
   BRAND_NAME: "ClickGrahak",
   DOMAIN: "clickgrahak.in",
   SITE_URL: "https://clickgrahak.in",
-  DEFAULT_LANG: "mr", // "mr" | "hi" | "en"
+  DEFAULT_LANG: "en", // "en" | "mr" | "hi" (English-first root /)
 
   // Contact details
   PHONE_DISPLAY: "+91 8698615947",
