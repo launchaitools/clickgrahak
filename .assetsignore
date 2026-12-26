@@ -1,0 +1,10 @@
+.git
+.agents
+.gitignore
+.assetsignore
+wrangler.jsonc
+skills-lock.json
+README.md
+docs
+*.py
+*.log

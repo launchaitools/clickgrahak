@@ -717,22 +717,37 @@
     var tabs = Array.prototype.slice.call(document.querySelectorAll(".tally-tab"));
     if (!wrap || !iframe) return;
 
+    var ALLOWED_PLANS = {
+      "starter compliance": { label: "Starter Compliance", form: "health" },
+      "interactive clinic": { label: "Interactive Clinic", form: "health" },
+      "hospital pro": { label: "Hospital Pro", form: "health" },
+      "pharmacy order": { label: "Pharmacy Order", form: "pharmacy" },
+      "free demo": { label: "Free Demo", form: "business" }
+    };
+
+    function resolveAllowedPlan(raw) {
+      var key = String(raw || "").trim().replace(/\s+/g, " ").toLowerCase();
+      return Object.prototype.hasOwnProperty.call(ALLOWED_PLANS, key) ? ALLOWED_PLANS[key] : null;
+    }
+
     var formsMap = getTallyFormsMap();
     var search = new URLSearchParams(window.location.search);
     var urlForm = String(search.get("form") || "").toLowerCase();
     var urlTemplate = search.get("template") || "";
-    var urlPlan = search.get("plan") || "";
+    var planMeta = resolveAllowedPlan(search.get("plan") || "");
     var urlSource = search.get("source") || "";
     var rawTplFromSource = "";
     if (urlSource.indexOf("template:") === 0 || urlSource.indexOf("demo:") === 0) {
       rawTplFromSource = urlSource.split(":").slice(1).join(":");
     }
     var templateParam = urlTemplate || rawTplFromSource;
-    var selectedPlan = urlPlan;
+    var selectedPlan = planMeta ? planMeta.label : "";
 
     var initialType = "";
     if (urlForm && Object.prototype.hasOwnProperty.call(formsMap, urlForm)) {
       initialType = urlForm;
+    } else if (planMeta) {
+      initialType = planMeta.form;
     } else if (templateParam) {
       initialType = inferFormTypeFromTemplate(templateParam);
     }
@@ -752,8 +767,9 @@
 
     function loadForm(type, planOverride) {
       if (!Object.prototype.hasOwnProperty.call(formsMap, type)) type = "health";
-      if (typeof planOverride === "string" && planOverride) {
-        selectedPlan = planOverride;
+      if (typeof planOverride === "string") {
+        var validOverride = resolveAllowedPlan(planOverride);
+        if (validOverride) selectedPlan = validOverride.label;
       }
 
       tabs.forEach(function (tab) {
@@ -827,14 +843,14 @@
       }
     });
 
-    // Plan buttons in Packages section preselect plan + matching business type form!
+    // Plan buttons in Packages section preselect whitelisted plan + matching business type form!
     document.querySelectorAll("[data-select-plan]").forEach(function (btn) {
       btn.addEventListener("click", function (ev) {
-        var planName = btn.getAttribute("data-select-plan") || "";
-        var formType = btn.getAttribute("data-select-form") || "health";
-        if (planName) {
+        var meta = resolveAllowedPlan(btn.getAttribute("data-select-plan") || "");
+        var formType = (meta && meta.form) || btn.getAttribute("data-select-form") || "health";
+        if (meta) {
           ev.preventDefault();
-          loadForm(formType, planName);
+          loadForm(formType, meta.label);
           var section = document.getElementById("enquiry");
           if (section) {
             section.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth" });
