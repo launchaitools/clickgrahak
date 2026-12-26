@@ -15,7 +15,8 @@ ClickGrahak builds mobile-friendly hospital, clinic, pharmacy, dairy and busines
 - Refund & Cancellation Policy: https://clickgrahak.in/refund.html (MR: /mr/refund.html, HI: /hi/refund.html)
 - Disclaimer: https://clickgrahak.in/disclaimer.html (MR: /mr/disclaimer.html, HI: /hi/disclaimer.html)
 - Call / WhatsApp: +91 8698615947 (https://wa.me/918698615947)
-- Email: kunal.palve10@gmail.com
+- Email: kunal@clickgrahak.in
+- Website Updates Email: updates@clickgrahak.in
 - Service area: All of Maharashtra (online delivery)
 - Languages: English (default /), Marathi (/mr/), Hindi (/hi/)
 
@@ -38,7 +39,7 @@ ClickGrahak builds mobile-friendly hospital, clinic, pharmacy, dairy and busines
 ## Maintenance Rules (Annual Care)
 - Minor change: text, photo, timing, phone, rate-chart update, offer banner, doctor info.
 - Major change: new page/section, design change, new feature/form, new language.
-- Update requests accepted by EMAIL only (send month's changes together in one email); minor changes done within 2 working days, urgent phone/address same day; unused changes do not carry forward.
+- Update requests accepted by EMAIL only (updates@clickgrahak.in — send month's changes together in one email); minor changes done within 2 working days, urgent phone/address same day; unused changes do not carry forward.
 - Includes domain/hosting renewal reminders and website uptime checks.
 
 ## Portfolio (Honest Status & Ratings as Provided)

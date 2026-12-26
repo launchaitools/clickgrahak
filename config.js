@@ -17,8 +17,8 @@ window.CLICKGRAHAK_CONFIG = {
   PHONE_DISPLAY: "+91 8698615947",
   PHONE_E164: "+918698615947",
   WHATSAPP_NUMBER: "918698615947", // digits only, with country code
-  OWNER_EMAIL: "kunal.palve10@gmail.com", // Primary contact & grievance email
-  UPDATE_EMAIL: "", // Optional dedicated email for website update requests (if empty, OWNER_EMAIL is used)
+  OWNER_EMAIL: "kunal@clickgrahak.in", // Primary contact & grievance email
+  UPDATE_EMAIL: "updates@clickgrahak.in", // Dedicated email for website update requests
 
   // Location & service area (Maharashtra-wide online delivery)
   BASE_LOCATION: "Bhokardan, Jalna, Maharashtra",

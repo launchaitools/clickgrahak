@@ -146,8 +146,8 @@
     });
 
     // Central OWNER_EMAIL & UPDATE_EMAIL (from config.js)
-    var ownerEmail = String(cfg.OWNER_EMAIL || "kunal.palve10@gmail.com").trim();
-    var updateEmail = String(cfg.UPDATE_EMAIL || "").trim() || ownerEmail;
+    var ownerEmail = String(cfg.OWNER_EMAIL || "kunal@clickgrahak.in").trim();
+    var updateEmail = String(cfg.UPDATE_EMAIL || "updates@clickgrahak.in").trim() || ownerEmail;
 
     var emailRow = document.getElementById("footer-email-row");
     var emailLink = document.getElementById("footer-email-link");

@@ -542,7 +542,7 @@ window.CLICKGRAHAK_I18N = {
         },
         {
           q: "वार्षिक देखभाल (Annual Care) मध्ये किती बदल मिळतात आणि कसे सांगायचे?",
-          a: "लहान बदल (मजकूर, फोटो, वेळ, फोन, दरपत्रक, offer banner, डॉक्टर माहिती) आणि मोठे बदल (नवीन पेज/विभाग, डिझाइन बदल, नवीन सुविधा/फॉर्म, नवीन भाषा): Starter ₹3,999 (12 लहान, 0 मोठे), Pharmacy ₹4,999 (18 लहान, 0 मोठे), Interactive Clinic ₹5,999 (24 लहान + 2 मोठे), Hospital Pro ₹9,999 (36 लहान + 4 मोठे). विनंत्या फक्त ईमेलवर स्वीकारल्या जातात (महिन्याचे सर्व बदल एकाच ईमेलमध्ये). लहान बदल 2 कामकाजाच्या दिवसांत व तातडीचा फोन/पत्ता बदल त्याच दिवशी केला जातो. मर्यादेबाहेरील बदलांची किंमत आधी लेखी सांगितली जाते; न वापरलेले बदल पुढील वर्षात जात नाहीत. यामध्ये domain/hosting renewal reminder आणि website uptime check समाविष्ट असतो."
+          a: "लहान बदल (मजकूर, फोटो, वेळ, फोन, दरपत्रक, offer banner, डॉक्टर माहिती) आणि मोठे बदल (नवीन पेज/विभाग, डिझाइन बदल, नवीन सुविधा/फॉर्म, नवीन भाषा): Starter ₹3,999 (12 लहान, 0 मोठे), Pharmacy ₹4,999 (18 लहान, 0 मोठे), Interactive Clinic ₹5,999 (24 लहान + 2 मोठे), Hospital Pro ₹9,999 (36 लहान + 4 मोठे). विनंत्या फक्त ईमेलवर स्वीकारल्या जातात (updates@clickgrahak.in — महिन्याचे सर्व बदल एकाच ईमेलमध्ये). लहान बदल 2 कामकाजाच्या दिवसांत व तातडीचा फोन/पत्ता बदल त्याच दिवशी केला जातो. मर्यादेबाहेरील बदलांची किंमत आधी लेखी सांगितली जाते; न वापरलेले बदल पुढील वर्षात जात नाहीत. यामध्ये domain/hosting renewal reminder आणि website uptime check समाविष्ट असतो."
         },
         {
           q: "पेमेंट कसं करायचं आणि GST लागतो का?",
@@ -1179,7 +1179,7 @@ window.CLICKGRAHAK_I18N = {
         },
         {
           q: "वार्षिक देखभाल (Annual Care) में कितने बदलाव मिलते हैं और कैसे भेजें?",
-          a: "छोटे बदलाव (टेक्स्ट, फ़ोटो, समय, फ़ोन, रेट चार्ट, offer banner, डॉक्टर जानकारी) और बड़े बदलाव (नया पेज/सेक्शन, डिज़ाइन, नया फ़ीचर/फ़ॉर्म, नई भाषा): Starter ₹3,999 (12 छोटे, 0 बड़े), Pharmacy ₹4,999 (18 छोटे, 0 बड़े), Interactive Clinic ₹5,999 (24 छोटे + 2 बड़े), Hospital Pro ₹9,999 (36 छोटे + 4 बड़े)। अनुरोध केवल ईमेल पर स्वीकार किए जाते हैं (महीने के सभी बदलाव एक ही ईमेल में)। छोटे बदलाव 2 कार्यदिवसों में और ज़रूरी फ़ोन/पता बदलाव उसी दिन होते हैं। सीमा से अधिक बदलाव के लिए पहले लिखित कीमत बताई जाएगी; बचे बदलाव अगले साल नहीं जुड़ते। साथ में domain/hosting renewal reminder और uptime check शामिल है।"
+          a: "छोटे बदलाव (टेक्स्ट, फ़ोटो, समय, फ़ोन, रेट चार्ट, offer banner, डॉक्टर जानकारी) और बड़े बदलाव (नया पेज/सेक्शन, डिज़ाइन, नया फ़ीचर/फ़ॉर्म, नई भाषा): Starter ₹3,999 (12 छोटे, 0 बड़े), Pharmacy ₹4,999 (18 छोटे, 0 बड़े), Interactive Clinic ₹5,999 (24 छोटे + 2 बड़े), Hospital Pro ₹9,999 (36 छोटे + 4 बड़े)। अनुरोध केवल ईमेल पर स्वीकार किए जाते हैं (updates@clickgrahak.in — महीने के सभी बदलाव एक ही ईमेल में)। छोटे बदलाव 2 कार्यदिवसों में और ज़रूरी फ़ोन/पता बदलाव उसी दिन होते हैं। सीमा से अधिक बदलाव के लिए पहले लिखित कीमत बताई जाएगी; बचे बदलाव अगले साल नहीं जुड़ते। साथ में domain/hosting renewal reminder और uptime check शामिल है।"
         },
         {
           q: "भुगतान कैसे करें और क्या GST लगता है?",
@@ -1817,7 +1817,7 @@ window.CLICKGRAHAK_I18N = {
         },
         {
           q: "How many updates are included in Annual Care?",
-          a: "Minor changes (text, photo, timing, phone, rate-chart update, offer banner, doctor info) and major changes (new page/section, design change, new feature/form, new language): Starter ₹3,999 (12 minor, no major), Pharmacy ₹4,999 (18 minor, no major), Interactive Clinic ₹5,999 (24 minor + 2 major), Hospital Pro ₹9,999 (36 minor + 4 major). Requests are accepted by EMAIL only (send the month's changes together in one email). Minor changes take 2 working days; urgent phone/address changes same day. Beyond-limit changes are quoted in writing before starting; unused changes do not carry over. Domain/hosting renewal reminders and uptime checks are included."
+          a: "Minor changes (text, photo, timing, phone, rate-chart update, offer banner, doctor info) and major changes (new page/section, design change, new feature/form, new language): Starter ₹3,999 (12 minor, no major), Pharmacy ₹4,999 (18 minor, no major), Interactive Clinic ₹5,999 (24 minor + 2 major), Hospital Pro ₹9,999 (36 minor + 4 major). Requests are accepted by EMAIL only (updates@clickgrahak.in — send the month's changes together in one email). Minor changes take 2 working days; urgent phone/address changes same day. Beyond-limit changes are quoted in writing before starting; unused changes do not carry over. Domain/hosting renewal reminders and uptime checks are included."
         },
         {
           q: "How do I pay and is GST charged?",
