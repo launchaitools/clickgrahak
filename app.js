@@ -721,12 +721,14 @@
     var search = new URLSearchParams(window.location.search);
     var urlForm = String(search.get("form") || "").toLowerCase();
     var urlTemplate = search.get("template") || "";
+    var urlPlan = search.get("plan") || "";
     var urlSource = search.get("source") || "";
     var rawTplFromSource = "";
     if (urlSource.indexOf("template:") === 0 || urlSource.indexOf("demo:") === 0) {
       rawTplFromSource = urlSource.split(":").slice(1).join(":");
     }
     var templateParam = urlTemplate || rawTplFromSource;
+    var selectedPlan = urlPlan;
 
     var initialType = "";
     if (urlForm && Object.prototype.hasOwnProperty.call(formsMap, urlForm)) {
@@ -735,8 +737,24 @@
       initialType = inferFormTypeFromTemplate(templateParam);
     }
 
-    function loadForm(type) {
+    function updateSelectedPlanPill(planName) {
+      var pill = document.getElementById("selected-template-pill");
+      if (!pill || !planName) return;
+      var prefix =
+        currentLang === "en"
+          ? "Selected plan: "
+          : currentLang === "hi"
+            ? "चुना गया plan: "
+            : "निवडलेला plan: ";
+      pill.textContent = prefix + planName;
+      pill.hidden = false;
+    }
+
+    function loadForm(type, planOverride) {
       if (!Object.prototype.hasOwnProperty.call(formsMap, type)) type = "health";
+      if (typeof planOverride === "string" && planOverride) {
+        selectedPlan = planOverride;
+      }
 
       tabs.forEach(function (tab) {
         var selected = tab.getAttribute("data-form-type") === type;
@@ -760,24 +778,70 @@
       embedParams.set("transparentBackground", "1");
       embedParams.set("dynamicHeight", "1");
 
-      // Forward hidden attribution fields into Tally: source, page, template (+ UTMs)
-      var sourceVal = urlSource || (templateParam ? "template:" + templateParam : "website");
+      // Forward hidden attribution fields into Tally: business_type, plan, lang, source, page, template (+ UTMs)
+      var sourceVal = urlSource || (selectedPlan ? "plan:" + selectedPlan : (templateParam ? "template:" + templateParam : "website"));
       embedParams.set("source", sourceVal);
+      embedParams.set("business_type", type);
+      embedParams.set("lang", currentLang);
       embedParams.set("page", window.location.pathname || "/");
+      if (selectedPlan) embedParams.set("plan", selectedPlan);
       if (templateParam) embedParams.set("template", templateParam);
       if (search.get("utm_source")) embedParams.set("utm_source", search.get("utm_source"));
       if (search.get("utm_medium")) embedParams.set("utm_medium", search.get("utm_medium"));
       if (search.get("utm_campaign")) embedParams.set("utm_campaign", search.get("utm_campaign"));
 
+      iframe.setAttribute("scrolling", "no");
       iframe.src = "https://tally.so/embed/" + encodeURIComponent(formId) + "?" + embedParams.toString();
-      iframe.style.height = (Number(cfg.TALLY_EMBED_HEIGHT) || 760) + "px";
+      iframe.style.height = (Number(cfg.TALLY_EMBED_HEIGHT) || 920) + "px";
       if (extLink) extLink.href = shareUrl;
 
+      if (selectedPlan) updateSelectedPlanPill(selectedPlan);
       if (promptBox) promptBox.hidden = true;
       wrap.hidden = false;
       // Always keep Call/WhatsApp fallback visible below the form
       if (fallback) fallback.hidden = false;
     }
+
+    // Listen for Tally dynamic height postMessage events to prevent nested scrollbars
+    window.addEventListener("message", function (ev) {
+      if (!ev || !ev.data) return;
+      var payload = ev.data;
+      if (typeof payload === "string") {
+        try {
+          payload = JSON.parse(payload);
+        } catch (_) {
+          return;
+        }
+      }
+      if (!payload || typeof payload !== "object") return;
+      var h = 0;
+      if (payload.event === "Tally.FormHeight" && payload.payload && Number(payload.payload.height)) {
+        h = Number(payload.payload.height);
+      } else if (payload.type === "tally-height" && Number(payload.height)) {
+        h = Number(payload.height);
+      } else if (payload.payload && Number(payload.payload.formHeight)) {
+        h = Number(payload.payload.formHeight);
+      }
+      if (h > 200 && h < 5000) {
+        iframe.style.height = Math.ceil(h + 24) + "px";
+      }
+    });
+
+    // Plan buttons in Packages section preselect plan + matching business type form!
+    document.querySelectorAll("[data-select-plan]").forEach(function (btn) {
+      btn.addEventListener("click", function (ev) {
+        var planName = btn.getAttribute("data-select-plan") || "";
+        var formType = btn.getAttribute("data-select-form") || "health";
+        if (planName) {
+          ev.preventDefault();
+          loadForm(formType, planName);
+          var section = document.getElementById("enquiry");
+          if (section) {
+            section.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth" });
+          }
+        }
+      });
+    });
 
     tabs.forEach(function (tab, idx) {
       tab.addEventListener("click", function () {
@@ -796,10 +860,13 @@
       });
     });
 
-    // Only auto-load Tally iframe when coming from a specific template/form URL param;
+    // Only auto-load Tally iframe when coming from a specific template/form/plan URL param;
     // otherwise wait until the visitor chooses one of the 3 crawlable business-type buttons.
     if (initialType) {
-      loadForm(initialType);
+      loadForm(initialType, selectedPlan);
+    } else if (selectedPlan) {
+      updateSelectedPlanPill(selectedPlan);
+      loadForm("health", selectedPlan);
     } else {
       tabs.forEach(function (tab) {
         tab.setAttribute("aria-selected", "false");
@@ -845,28 +912,38 @@
     if (!counters.length) return;
 
     function animateCounter(el) {
-      var target = Number(el.getAttribute("data-count-target")) || 0;
-      if (prefersReducedMotion || target <= 0) {
-        el.textContent = String(target);
+      if (el.dataset.counted === "1") return;
+      el.dataset.counted = "1";
+      var raw = String(el.getAttribute("data-count-target") || "").trim();
+      var match = raw.match(/^(\d+)(.*)$/);
+      if (!match || prefersReducedMotion) {
+        el.textContent = raw;
+        return;
+      }
+      var target = parseInt(match[1], 10);
+      var suffix = match[2] || "";
+      if (!Number.isFinite(target) || target <= 0) {
+        el.textContent = raw;
         return;
       }
       var start = performance.now();
-      var duration = 820;
+      var duration = 380;
       function frame(now) {
         var progress = Math.min(1, (now - start) / duration);
         var eased = 1 - Math.pow(1 - progress, 3);
-        el.textContent = String(Math.round(target * eased));
+        var val = Math.round(target * eased);
+        el.textContent = String(progress < 1 ? val : target) + suffix;
         if (progress < 1) {
           window.requestAnimationFrame(frame);
         } else {
-          el.textContent = String(target);
+          el.textContent = raw;
         }
       }
       window.requestAnimationFrame(frame);
     }
 
     if (prefersReducedMotion || !("IntersectionObserver" in window)) {
-      counters.forEach(animateCounter);
+      counters.forEach(function (el) { el.textContent = el.getAttribute("data-count-target") || el.textContent; });
       return;
     }
 
@@ -879,7 +956,7 @@
           }
         });
       },
-      { threshold: 0.4 }
+      { threshold: 0.1 }
     );
 
     counters.forEach(function (el) {

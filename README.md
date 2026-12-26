@@ -8,7 +8,7 @@ English-first static multilingual portfolio, pricing, Template Demo Builder, blo
 ## File Structure (English-First Static URLs)
 
 - `/` (`index.html`), `/mr/index.html`, `/hi/index.html` — static homepage per language (EN default)
-- `/demo.html`, `/mr/demo.html`, `/hi/demo.html` — Template Demo Builder (12 templates, browser-only photos, offline-capable)
+- `/demo.html`, `/mr/demo.html`, `/hi/demo.html` — Template Demo Builder (12 templates, photos stay in your browser)
 - `/privacy.html`, `/terms.html`, `/refund.html`, `/disclaimer.html` (+ `/mr/` and `/hi/`) — legal pages in all 3 languages
 - `/blog/` (`blog/index.html`, EN default) & `/blog/mr/` (`blog/mr/index.html`, MR) — live blog indexes
 - `/blog/en/<slug>.html` & `/blog/<slug>.html` — bilingual blog articles (15 live at launch; 15 queued in `docs/blog-publish-queue.md`)

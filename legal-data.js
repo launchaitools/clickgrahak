@@ -207,12 +207,12 @@ window.CLICKGRAHAK_LEGAL = {
           ]
         },
         {
-          title: "4. Domain आणि शासकीय शुल्क",
-          body: "Domain चा प्रत्यक्ष खर्च वेगळा असतो आणि तो तुमच्या व्यवसायाच्या नावाने नोंदवला जातो. कोणतेही शासकीय शुल्क किंवा कर (लागू असल्यास) पॅकेजमध्ये समाविष्ट नसतात."
+          title: "4. Domain, GST आणि शासकीय शुल्क",
+          body: "दाखवलेले दर हेच अंतिम देय रक्कम आहेत. सध्या कोणताही GST आकारला जात नाही. Domain खर्च वेगळा व प्रत्यक्ष दराने (सुमारे ₹99–₹899/वर्ष) असतो आणि तो तुमच्या व्यवसायाच्या नावाने नोंदवला जातो. कोणतेही शासकीय शुल्क पॅकेजमध्ये समाविष्ट नाही."
         },
         {
           title: "5. पेमेंट पद्धत व Quotation मुदत",
-          body: "कामाची सुरुवात करताना 50% advance आणि website live झाल्यावर उरलेले 50% पेमेंट देणे अपेक्षित आहे. दिलेलं लेखी quotation जारी तारखेपासून 15 दिवसांसाठी वैध राहील. पेमेंटला उशीर झाल्यास काम किंवा live ठेवण्याची प्रक्रिया तात्पुरती थांबवली जाऊ शकते."
+          body: "पेमेंट पद्धत: UPI / PhonePe QR — कामाच्या सुरुवातीला 50% advance आणि website live झाल्यावर उरलेले 50%. या website वर कोणतेही ऑनलाईन पेमेंट गेटवे किंवा QR इमेज नाही; लेखी quotation मंजूर झाल्यावरच QR WhatsApp वर पाठवला जातो. quotation जारी तारखेपासून 15 दिवसांसाठी वैध राहील. पेमेंटला उशीर झाल्यास काम किंवा live ठेवण्याची प्रक्रिया तात्पुरती थांबवली जाऊ शकते."
         },
         {
           title: "6. वार्षिक देखभाल (Annual Care Plan) व बदलांची मर्यादा",
@@ -279,12 +279,12 @@ window.CLICKGRAHAK_LEGAL = {
           ]
         },
         {
-          title: "4. Domain और सरकारी शुल्क",
-          body: "Domain का वास्तविक खर्च अलग होता है और वह आपके व्यवसाय के नाम पर लिया जाता है। सरकारी शुल्क या लागू कर पैकेज में शामिल नहीं हैं।"
+          title: "4. Domain, GST और सरकारी शुल्क",
+          body: "दिखाए गए दर ही अंतिम देय राशि हैं। अभी कोई GST नहीं लिया जाता है। Domain खर्च अलग और वास्तविक दर (लगभग ₹99–₹899/वर्ष) पर होता है और वह आपके व्यवसाय के नाम पर लिया जाता है। सरकारी शुल्क पैकेज में शामिल नहीं हैं।"
         },
         {
-          title: "5. भुगतान शर्तें और Quotation वैधता",
-          body: "काम शुरू करते समय 50% advance और website live होने के बाद बाकी 50% भुगतान देय होता है। लिखित quotation जारी होने की तारीख से 15 दिनों तक मान्य रहेगा। भुगतान में देरी होने पर काम या वेबसाइट सेवा अस्थायी रूप से रोकी जा सकती है।"
+          title: "5. भुगतान तरीका और Quotation वैधता",
+          body: "भुगतान तरीका: UPI / PhonePe QR — काम शुरू करते समय 50% advance और website live होने के बाद बाकी 50%। इस website पर कोई ऑनलाइन पेमेंट गेटवे या QR इमेज नहीं है; लिखित quotation मंज़ूरी के बाद QR WhatsApp पर भेजा जाता है। quotation जारी होने की तारीख से 15 दिनों तक मान्य रहेगा। भुगतान में देरी होने पर काम या वेबसाइट सेवा अस्थायी रूप से रोकी जा सकती है।"
         },
         {
           title: "6. वार्षिक देखभाल (Annual Care Plan) और बदलाव सीमा",
@@ -351,12 +351,12 @@ window.CLICKGRAHAK_LEGAL = {
           ]
         },
         {
-          title: "4. Domain & government fees",
-          body: "Domain charges are billed separately at actuals and registered in the client's name. Government fees or applicable statutory charges are not included."
+          title: "4. Domain, GST & government fees",
+          body: "Prices shown are the amount payable. No GST is charged at present. Domain cost is separate at actual (about ₹99–₹899/year) and is registered in the client's name. Government fees are not included."
         },
         {
-          title: "5. Payment terms & quotation validity",
-          body: "Payment is 50% advance before work starts and 50% after the website goes live. Written quotations are valid for 15 days from the issue date. Delayed payment may pause work or live maintenance."
+          title: "5. Payment method & quotation validity",
+          body: "Payment method: UPI / PhonePe QR — 50% advance before work starts and 50% after the website goes live. There is no online payment gateway or QR image on this website; the QR is shared on WhatsApp after quotation approval. Written quotations are valid for 15 days from the issue date. Delayed payment may pause work or live maintenance."
         },
         {
           title: "6. Annual Care Plan & maintenance scope",

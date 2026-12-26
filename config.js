@@ -30,7 +30,7 @@ window.CLICKGRAHAK_CONFIG = {
     pharmacy: "https://tally.so/r/jexVMa",
     business: "https://tally.so/r/rDEZlN"
   },
-  TALLY_EMBED_HEIGHT: 760,
+  TALLY_EMBED_HEIGHT: 920,
 
   // Editable package pricing (INR) — 4 paid packages (+ Free Demo ₹0)
   PACKAGES: {

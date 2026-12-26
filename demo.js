@@ -17,7 +17,26 @@
   var activeTemplateId = templates.length ? templates[0].id : "";
   var previewMode = "mobile"; // "mobile" | "desktop"
 
-  // User-entered state persists across template switches!
+  // Track user-edited identity fields so switching templates loads the new template's
+  // sample services/timings/about/owner while keeping business name, town & phone user typed.
+  var KEEP_KEYS = ["businessName", "town", "mobile", "whatsapp"];
+  var dirtyFields = { businessName: false, town: false, mobile: false, whatsapp: false };
+
+  var LAYOUT_LABELS = {
+    "classic": "Classic layout",
+    "split-hero": "Split hero",
+    "card-stack": "Card stack",
+    "bright-center": "Centered grid",
+    "sidebar-info": "Sidebar info",
+    "action-first": "Order-first",
+    "ledger-grid": "Ledger grid",
+    "banner-tiles": "Banner tiles",
+    "clean-market": "Clean list",
+    "editorial": "Editorial split",
+    "academic": "Batch grid",
+    "menu-dark": "Dark menu"
+  };
+
   var initialSample = (templates[0] && templates[0].sample) || {};
   var state = {
     businessName: initialSample.businessName || "",
@@ -35,6 +54,31 @@
     logoDataUrl: "",
     gallery: [] // array of object URLs or data URLs (local browser ONLY!)
   };
+
+  function applyTemplateSample(tpl, forceAll) {
+    if (!tpl || !tpl.sample) return;
+    var s = tpl.sample;
+    if (forceAll || !dirtyFields.businessName) state.businessName = s.businessName || "";
+    if (forceAll || !dirtyFields.town) state.town = s.town || "";
+    if (forceAll || !dirtyFields.mobile) state.mobile = s.mobile || "";
+    if (forceAll || !dirtyFields.whatsapp) state.whatsapp = s.whatsapp || "";
+    state.owner = s.owner || "";
+    state.address = s.address || "";
+    state.timings = s.timings || "";
+    state.about = s.about || "";
+    state.services = cloneServices(s.services || []);
+    if (forceAll) {
+      dirtyFields.businessName = false;
+      dirtyFields.town = false;
+      dirtyFields.mobile = false;
+      dirtyFields.whatsapp = false;
+      state.customThemePicked = false;
+    }
+    if (forceAll || !state.customThemePicked) {
+      state.primary = tpl.primary;
+      state.accent = tpl.accent;
+    }
+  }
 
   function cloneServices(list) {
     return list.map(function (s) {
@@ -117,7 +161,7 @@
     });
 
     visible.forEach(function (tpl) {
-      var btn = el("button", "tpl-card");
+      var btn = el("button", "tpl-card" + (tpl.dark ? " is-dark" : ""));
       btn.type = "button";
       btn.setAttribute("data-template-id", tpl.id);
       btn.setAttribute("aria-pressed", tpl.id === activeTemplateId ? "true" : "false");
@@ -127,13 +171,14 @@
       thumb.style.setProperty("--t-accent", tpl.accent);
       thumb.style.setProperty("--t-bg", tpl.bg);
       thumb.style.setProperty("--t-surface", tpl.surface);
+      thumb.style.setProperty("--t-ink", tpl.ink || "#132B28");
 
       var bar = el("div", "tpl-thumb-bar");
       bar.appendChild(el("span", "tpl-thumb-dot"));
       bar.appendChild(el("span", "tpl-thumb-chip"));
       thumb.appendChild(bar);
 
-      var activeTag = el("span", "tpl-active-tag", ui.activeLabel || "निवडलेले");
+      var activeTag = el("span", "tpl-active-tag", ui.activeLabel || "Active");
       thumb.appendChild(activeTag);
 
       var body = el("div", "tpl-thumb-body layout-" + (tpl.thumbLayout || "stack"));
@@ -149,21 +194,28 @@
       thumb.appendChild(body);
 
       var meta = el("div", "tpl-meta");
-      meta.appendChild(el("span", "tpl-name", tpl.name));
-      meta.appendChild(el("span", "tpl-cat", tpl.catLabel[currentLang] || tpl.catLabel.mr));
+      var metaRow = el("div", "tpl-meta-row");
+      metaRow.appendChild(el("span", "tpl-name", tpl.name));
+      var swatches = el("span", "tpl-swatch-pair");
+      swatches.setAttribute("aria-hidden", "true");
+      var d1 = el("span", "tpl-swatch-dot");
+      d1.style.background = tpl.primary;
+      var d2 = el("span", "tpl-swatch-dot");
+      d2.style.background = tpl.accent;
+      swatches.appendChild(d1);
+      swatches.appendChild(d2);
+      metaRow.appendChild(swatches);
+      meta.appendChild(metaRow);
+      meta.appendChild(el("span", "tpl-layout-tag", LAYOUT_LABELS[tpl.layout] || "Clean layout"));
 
       btn.appendChild(thumb);
       btn.appendChild(meta);
 
       btn.addEventListener("click", function () {
         activeTemplateId = tpl.id;
-        // Switching template preserves ALL user-entered data & photos!
-        // Apply template default palette only if user hasn't manually picked a custom theme.
-        if (!state.customThemePicked) {
-          state.primary = tpl.primary;
-          state.accent = tpl.accent;
-          syncColorControls();
-        }
+        // Auto-load this template's sample content, keeping typed business name / town / phone / WA
+        applyTemplateSample(tpl, false);
+        syncFormFromState();
         renderTemplateGallery();
         renderPreview();
         updateWantLinks();
@@ -635,7 +687,11 @@
       var node = document.getElementById(pair[0]);
       if (!node) return;
       node.addEventListener("input", function () {
-        state[pair[1]] = node.value;
+        var key = pair[1];
+        state[key] = node.value;
+        if (KEEP_KEYS.indexOf(key) !== -1) {
+          dirtyFields[key] = Boolean(node.value.trim());
+        }
         renderPreview();
         updateWantLinks();
       });
@@ -655,19 +711,10 @@
       resetBtn.addEventListener("click", function () {
         var tpl = getActiveTemplate();
         if (!tpl) return;
-        var s = tpl.sample;
-        state.businessName = s.businessName;
-        state.owner = s.owner;
-        state.mobile = s.mobile;
-        state.whatsapp = s.whatsapp;
-        state.address = s.address;
-        state.town = s.town;
-        state.timings = s.timings;
-        state.about = s.about;
-        state.services = cloneServices(s.services);
-        state.primary = tpl.primary;
-        state.accent = tpl.accent;
-        state.customThemePicked = false;
+        var ui = getUi();
+        var msg = ui.confirmReset || "Loading this template sample will overwrite the details you typed. Continue?";
+        if (!window.confirm(msg)) return;
+        applyTemplateSample(tpl, true);
         syncFormFromState();
         renderPreview();
         updateWantLinks();
@@ -772,8 +819,7 @@
     templates.forEach(function (t) {
       if (t.id === urlTpl) {
         activeTemplateId = t.id;
-        state.primary = t.primary;
-        state.accent = t.accent;
+        applyTemplateSample(t, true);
       }
     });
   }

@@ -25,7 +25,9 @@ ClickGrahak builds mobile-friendly hospital, clinic, pharmacy, dairy and busines
 - Interactive Clinic (Recommended): ₹19,999 (Annual Care ₹5,999/yr — 24 minor + 2 major changes)
 - Hospital Pro: ₹34,999 (Annual Care ₹9,999/yr — 36 minor + 4 major changes)
 - Pharmacy Order: ₹12,999 (Annual Care ₹4,999/yr — 18 minor changes, 0 major)
-- Domain cost separate at actuals. Government fees excluded. 50% advance / 50% after go-live. Quotation valid 15 days.
+- Prices shown are the amount payable. No GST is charged at present.
+- Domain cost is separate at actual (about ₹99–₹899/year). Government fees excluded.
+- Payment method: UPI / PhonePe QR — 50% advance / 50% after go-live (no online payment gateway on the website; QR shared on WhatsApp after quotation approval). Quotation valid 15 days.
 - No ranking, traffic, or customer-count guarantees.
 
 ## WhatsApp API Add-On (Paid Extra, Utility / Service Messages Only)

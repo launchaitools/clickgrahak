@@ -63,7 +63,7 @@ window.CLICKGRAHAK_I18N = {
     },
     stats: {
       items: [
-        { num: "8", label: "खरे Projects (Portfolio)" },
+        { num: "8", label: "तयार केलेले प्रकल्प" },
         { num: "12", label: "Ready Demo Templates" },
         { num: "3", label: "भाषा सपोर्ट (MR / HI / EN)" },
         { num: "4", label: "सोप्या ऑनलाईन पायऱ्या" }
@@ -255,7 +255,7 @@ window.CLICKGRAHAK_I18N = {
     },
     work: {
       eyebrow: "आमचं काम (Portfolio)",
-      heading: "आत्तापर्यंत तयार केलेले खरे Projects",
+      heading: "आम्ही तयार केलेले 8 प्रकल्प",
       lead: "प्रत्येक project ची सध्याची स्थिती आणि मिळालेले खरे ratings जसे आहेत तसे दाखवले आहेत. कोणतीही खोटी वाक्ये किंवा बनावट नावे नाहीत.",
       statusLive: "Live",
       statusDev: "Under Development",
@@ -385,9 +385,10 @@ window.CLICKGRAHAK_I18N = {
       builderBannerDesc: "12 तयार templates मध्ये तुमचं नाव, दरपत्रक आणि फोटो टाकून थेट ब्राउझरमध्ये live demo पाहा.",
       builderBannerCta: "Template Demo Builder उघडा →",
       terms: [
-        "Domain खर्च प्रत्यक्ष व वेगळा असेल.",
+        "दाखवलेले दर हेच अंतिम देय रक्कम आहेत. सध्या कोणताही GST आकारला जात नाही.",
+        "Domain खर्च वेगळा व प्रत्यक्ष दराने (सुमारे ₹99–₹899/वर्ष) असेल.",
         "शासकीय शुल्क समाविष्ट नाही.",
-        "पेमेंट अटी: 50% आगाऊ (advance) / 50% live झाल्यावर.",
+        "पेमेंट पद्धत: UPI / PhonePe QR — 50% advance, 50% live झाल्यावर (quotation मंजुरीनंतर QR WhatsApp वर दिला जातो).",
         "फक्त Free Demo नमुना मोफत आहे; कायमस्वरूपी मोफत website नाही."
       ],
       items: [
@@ -542,6 +543,10 @@ window.CLICKGRAHAK_I18N = {
         {
           q: "वार्षिक देखभाल (Annual Care) मध्ये किती बदल मिळतात आणि कसे सांगायचे?",
           a: "लहान बदल (मजकूर, फोटो, वेळ, फोन, दरपत्रक, offer banner, डॉक्टर माहिती) आणि मोठे बदल (नवीन पेज/विभाग, डिझाइन बदल, नवीन सुविधा/फॉर्म, नवीन भाषा): Starter ₹3,999 (12 लहान, 0 मोठे), Pharmacy ₹4,999 (18 लहान, 0 मोठे), Interactive Clinic ₹5,999 (24 लहान + 2 मोठे), Hospital Pro ₹9,999 (36 लहान + 4 मोठे). विनंत्या फक्त ईमेलवर स्वीकारल्या जातात (महिन्याचे सर्व बदल एकाच ईमेलमध्ये). लहान बदल 2 कामकाजाच्या दिवसांत व तातडीचा फोन/पत्ता बदल त्याच दिवशी केला जातो. मर्यादेबाहेरील बदलांची किंमत आधी लेखी सांगितली जाते; न वापरलेले बदल पुढील वर्षात जात नाहीत. यामध्ये domain/hosting renewal reminder आणि website uptime check समाविष्ट असतो."
+        },
+        {
+          q: "पेमेंट कसं करायचं आणि GST लागतो का?",
+          a: "दाखवलेले दर हेच अंतिम देय रक्कम आहेत; सध्या कोणताही GST आकारला जात नाही. Domain खर्च वेगळा व प्रत्यक्ष दराने (सुमारे ₹99–₹899/वर्ष) असतो. पेमेंट UPI / PhonePe QR ने घेतले जाते — 50% advance आणि 50% website live झाल्यावर. या website वर कोणतेही ऑनलाईन पेमेंट गेटवे किंवा QR नाही; लेखी quotation मंजूर झाल्यावरच QR WhatsApp वर पाठवला जातो."
         }
       ]
     },
@@ -695,7 +700,7 @@ window.CLICKGRAHAK_I18N = {
     },
     stats: {
       items: [
-        { num: "8", label: "असली Projects (Portfolio)" },
+        { num: "8", label: "बनाए हुए प्रोजेक्ट" },
         { num: "12", label: "Ready Demo Templates" },
         { num: "3", label: "भाषा सपोर्ट (MR / HI / EN)" },
         { num: "4", label: "आसान ऑनलाइन कदम" }
@@ -887,7 +892,7 @@ window.CLICKGRAHAK_I18N = {
     },
     work: {
       eyebrow: "हमारा काम (Portfolio)",
-      heading: "अब तक बनाए गए असली Projects",
+      heading: "हमने बनाए हुए 8 प्रोजेक्ट",
       lead: "हर project की वर्तमान स्थिति और मिले असली ratings ज्यों के त्यों दिखाए गए हैं। कोई बनावटी समीक्षा या झूठे नाम नहीं हैं।",
       statusLive: "Live",
       statusDev: "Under Development",
@@ -1017,9 +1022,10 @@ window.CLICKGRAHAK_I18N = {
       builderBannerDesc: "12 तैयार templates में अपना नाम, रेट लिस्ट और फ़ोटो डालकर सीधे ब्राउज़र में live demo देखें।",
       builderBannerCta: "Template Demo Builder खोलें →",
       terms: [
-        "Domain का वास्तविक खर्च अलग से होगा।",
+        "दिखाए गए दर ही अंतिम देय राशि हैं। अभी कोई GST नहीं लिया जाता है।",
+        "Domain खर्च अलग और वास्तविक दर (लगभग ₹99–₹899/वर्ष) पर होगा।",
         "सरकारी शुल्क शामिल नहीं हैं।",
-        "भुगतान शर्तें: 50% advance / 50% live होने के बाद।",
+        "भुगतान तरीका: UPI / PhonePe QR — 50% advance, 50% live होने के बाद (quotation मंज़ूरी के बाद QR WhatsApp पर भेजा जाता है)।",
         "सिर्फ़ Free Demo सैंपल मुफ़्त है; स्थायी मुफ़्त website नहीं।"
       ],
       items: [
@@ -1174,6 +1180,10 @@ window.CLICKGRAHAK_I18N = {
         {
           q: "वार्षिक देखभाल (Annual Care) में कितने बदलाव मिलते हैं और कैसे भेजें?",
           a: "छोटे बदलाव (टेक्स्ट, फ़ोटो, समय, फ़ोन, रेट चार्ट, offer banner, डॉक्टर जानकारी) और बड़े बदलाव (नया पेज/सेक्शन, डिज़ाइन, नया फ़ीचर/फ़ॉर्म, नई भाषा): Starter ₹3,999 (12 छोटे, 0 बड़े), Pharmacy ₹4,999 (18 छोटे, 0 बड़े), Interactive Clinic ₹5,999 (24 छोटे + 2 बड़े), Hospital Pro ₹9,999 (36 छोटे + 4 बड़े)। अनुरोध केवल ईमेल पर स्वीकार किए जाते हैं (महीने के सभी बदलाव एक ही ईमेल में)। छोटे बदलाव 2 कार्यदिवसों में और ज़रूरी फ़ोन/पता बदलाव उसी दिन होते हैं। सीमा से अधिक बदलाव के लिए पहले लिखित कीमत बताई जाएगी; बचे बदलाव अगले साल नहीं जुड़ते। साथ में domain/hosting renewal reminder और uptime check शामिल है।"
+        },
+        {
+          q: "भुगतान कैसे करें और क्या GST लगता है?",
+          a: "दिखाए गए दर ही अंतिम देय राशि हैं; अभी कोई GST नहीं लिया जाता है। Domain खर्च अलग और वास्तविक दर (लगभग ₹99–₹899/वर्ष) पर होता है। भुगतान UPI / PhonePe QR से लिया जाता है — 50% advance और 50% website live होने के बाद। इस website पर कोई ऑनलाइन पेमेंट गेटवे या QR नहीं है; लिखित quotation मंज़ूरी के बाद QR WhatsApp पर भेजा जाता है।"
         }
       ]
     },
@@ -1328,7 +1338,7 @@ window.CLICKGRAHAK_I18N = {
     },
     stats: {
       items: [
-        { num: "8", label: "Real Projects (Portfolio)" },
+        { num: "8", label: "Projects We Built" },
         { num: "12", label: "Ready Demo Templates" },
         { num: "3", label: "Languages (MR / HI / EN)" },
         { num: "4", label: "Simple Online Steps" }
@@ -1520,7 +1530,7 @@ window.CLICKGRAHAK_I18N = {
     },
     work: {
       eyebrow: "Our Work",
-      heading: "Real projects built honestly",
+      heading: "8 projects we built",
       lead: "Current status and exact reviewer ratings are shown as provided — zero invented quotes, numbers or fake clients.",
       statusLive: "Live",
       statusDev: "Under Development",
@@ -1650,9 +1660,10 @@ window.CLICKGRAHAK_I18N = {
       builderBannerDesc: "Pick from 12 ready templates, add your name, rates and photos, and preview live in your browser.",
       builderBannerCta: "Open Template Demo Builder →",
       terms: [
-        "Domain cost is billed separately at actuals.",
+        "Prices shown are the amount payable. No GST is charged at present.",
+        "Domain cost is separate at actual (about ₹99–₹899/year).",
         "Government fees are not included.",
-        "Payment terms: 50% advance / 50% after go-live.",
+        "Payment: UPI / PhonePe QR — 50% advance, 50% after go-live (QR shared on WhatsApp after quotation approval).",
         "Only the initial Free Demo preview is free; this is not a permanently free website."
       ],
       items: [
@@ -1807,6 +1818,10 @@ window.CLICKGRAHAK_I18N = {
         {
           q: "How many updates are included in Annual Care?",
           a: "Minor changes (text, photo, timing, phone, rate-chart update, offer banner, doctor info) and major changes (new page/section, design change, new feature/form, new language): Starter ₹3,999 (12 minor, no major), Pharmacy ₹4,999 (18 minor, no major), Interactive Clinic ₹5,999 (24 minor + 2 major), Hospital Pro ₹9,999 (36 minor + 4 major). Requests are accepted by EMAIL only (send the month's changes together in one email). Minor changes take 2 working days; urgent phone/address changes same day. Beyond-limit changes are quoted in writing before starting; unused changes do not carry over. Domain/hosting renewal reminders and uptime checks are included."
+        },
+        {
+          q: "How do I pay and is GST charged?",
+          a: "Prices shown are the amount payable; no GST is charged at present. Domain cost is separate at actual (about ₹99–₹899/year). Payment is by UPI / PhonePe QR — 50% advance and 50% after go-live. There is no online payment gateway or QR image on this website; the QR is shared on WhatsApp after quotation approval."
         }
       ]
     },
