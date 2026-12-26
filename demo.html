@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Template Demo Builder — 12 तयार Website Templates | ClickGrahak</title>
+  <meta name="description" content="2 मिनिटांत तुमच्या व्यवसायाची website स्वतः पाहा. 12 तयार templates, तुमचं नाव, दरपत्रक आणि फक्त browser मध्ये राहणारे फोटो.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://clickgrahak.in/demo.html">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#0b6b3a">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ClickGrahak">
+  <meta property="og:title" content="Template Demo Builder — ClickGrahak">
+  <meta property="og:description" content="12 तयार templates मधून 2 मिनिटांत तुमच्या व्यवसायाची website स्वतः पाहा. आधी पाहा, मग ठरवा.">
+  <meta property="og:url" content="https://clickgrahak.in/demo.html">
+  <meta property="og:image" content="https://clickgrahak.in/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ClickGrahak — एक Click, थेट ग्राहक | Business Website, SEO, GEO, WhatsApp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Template Demo Builder — ClickGrahak">
+  <meta name="twitter:description" content="12 तयार templates मध्ये 2 मिनिटांत तुमची website स्वतः पाहा.">
+  <meta name="twitter:image" content="https://clickgrahak.in/assets/og-image.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="demo.css">
+</head>
+<body data-page="demo">
+  <a class="skip-link" href="#demo-main">मुख्य मजकुराकडे जा</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="ClickGrahak मुख्यपृष्ठ">
+        <span class="brand-logo-wrap">
+          <img src="assets/logo.svg" alt="ClickGrahak" class="brand-logo-img" width="175" height="31">
+          <span class="brand-tagline-mini" data-i18n="brand.tagline">एक Click, थेट ग्राहक.</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="भाषा निवडा">
+          <button type="button" class="lang-btn" data-lang-btn="mr" aria-pressed="true">मराठी</button>
+          <button type="button" class="lang-btn" data-lang-btn="hi" aria-pressed="false">हिंदी</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="blog/index.html" class="btn btn-outline btn-sm header-home-btn" data-i18n="nav.blog">ब्लॉग</a>
+        <a href="index.html" class="btn btn-outline btn-sm header-home-btn" data-i18n="nav.home">मुख्यपृष्ठ</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="demo-main">
+    <section class="demo-hero">
+      <div class="container">
+        <span class="section-eyebrow" style="color:#FDBA8C;" data-demo-i18n="eyebrow">Template Demo Builder • 12 तयार Templates</span>
+        <h1 data-demo-i18n="heroTitle">तुमची website कशी दिसेल ते 2 मिनिटांत स्वतः पाहा</h1>
+        <p data-demo-i18n="heroSub">खालीलपैकी कोणतंही template निवडा, तुमचं नाव, सेवा आणि दरपत्रक बदला — live preview लगेच दिसेल. कोणतंही खातं नाही आणि फोटो आमच्याकडे पाठवले जात नाहीत.</p>
+        <div class="demo-hero-badges">
+          <span class="demo-pill-badge" data-demo-i18n="badge1">12 Templates</span>
+          <span class="demo-pill-badge" data-demo-i18n="badge2">फक्त browser मध्ये (offline)</span>
+          <span class="demo-pill-badge" data-demo-i18n="badge3">आधी पाहा, मग ठरवा</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Template Gallery with Category Filters -->
+    <section id="template-gallery" class="gallery-section">
+      <div class="container">
+        <div class="gallery-head">
+          <div>
+            <h2 data-demo-i18n="galleryTitle">1. तुमच्या व्यवसायासाठी Template निवडा</h2>
+            <p data-demo-i18n="gallerySub">Template बदलल्यावर तुमची भरलेली माहिती व फोटो तसेच राहतात.</p>
+          </div>
+          <div id="template-filters" class="filter-bar" role="group" aria-label="व्यवसाय प्रकारानुसार filter"></div>
+        </div>
+        <div id="template-grid" class="template-grid"></div>
+      </div>
+    </section>
+
+    <!-- Builder Form + Live Preview -->
+    <section id="demo-builder" class="builder-section">
+      <div class="container builder-grid">
+        <!-- Left: Details Form -->
+        <aside class="builder-form-panel" aria-label="व्यवसाय माहिती फॉर्म">
+          <div class="panel-head">
+            <h2 data-demo-i18n="formTitle">2. तुमची माहिती भरा</h2>
+            <button type="button" id="reset-sample-btn" class="btn btn-outline btn-sm" data-demo-i18n="resetSampleBtn">या template चा नमुना भरा</button>
+          </div>
+
+          <div class="form-group">
+            <label for="f-biz-name" class="form-label" data-demo-i18n="lblBizName">व्यवसायाचं नाव</label>
+            <input id="f-biz-name" type="text" class="form-input" autocomplete="organization">
+          </div>
+
+          <div class="form-group">
+            <label for="f-owner" class="form-label" data-demo-i18n="lblOwner">मालक / डॉक्टर नाव व पदवी</label>
+            <input id="f-owner" type="text" class="form-input">
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="f-mobile" class="form-label" data-demo-i18n="lblMobile">मोबाईल नंबर</label>
+              <input id="f-mobile" type="tel" class="form-input" inputmode="tel">
+            </div>
+            <div class="form-group">
+              <label for="f-wa" class="form-label" data-demo-i18n="lblWa">WhatsApp नंबर</label>
+              <input id="f-wa" type="tel" class="form-input" inputmode="tel">
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="f-address" class="form-label" data-demo-i18n="lblAddress">पत्ता</label>
+              <input id="f-address" type="text" class="form-input">
+            </div>
+            <div class="form-group">
+              <label for="f-town" class="form-label" data-demo-i18n="lblTown">गाव / शहर</label>
+              <input id="f-town" type="text" class="form-input">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="f-timings" class="form-label" data-demo-i18n="lblTimings">वेळा (Timings)</label>
+            <input id="f-timings" type="text" class="form-input">
+          </div>
+
+          <div class="form-group">
+            <label for="f-about" class="form-label" data-demo-i18n="lblAbout">व्यवसायाबद्दल माहिती</label>
+            <textarea id="f-about" class="form-textarea"></textarea>
+          </div>
+
+          <div class="form-group">
+            <span class="form-label" data-demo-i18n="lblServices">सेवा आणि दरपत्रक (Rows जोडा / काढा)</span>
+            <div id="service-rows" class="service-rows-wrap"></div>
+            <button type="button" id="add-service-btn" class="btn btn-outline btn-sm" data-demo-i18n="addRowBtn">+ सेवा जोडा</button>
+          </div>
+
+          <div class="form-group">
+            <span class="form-label" data-demo-i18n="lblTheme">रंग (Colour Theme)</span>
+            <div id="theme-swatches" class="theme-swatches"></div>
+          </div>
+
+          <div class="form-group" style="margin-bottom:0;">
+            <span class="form-label" data-demo-i18n="lblPhotos">Logo आणि फोटो (कमाल 6 फोटो)</span>
+            <div class="privacy-inline-box" id="photo-privacy-note" data-demo-i18n="privacyLine">तुमचे फोटो फक्त तुमच्या browser मध्ये राहतात, आमच्याकडे पाठवले जात नाहीत.</div>
+
+            <div class="upload-row">
+              <label for="f-logo" class="form-label" style="margin:0;" data-demo-i18n="lblLogoUpload">Logo अपलोड करा (1 फोटो)</label>
+              <input id="f-logo" type="file" accept="image/*" class="file-input">
+              <div id="logo-thumb-box" class="thumb-strip"></div>
+            </div>
+
+            <div class="upload-row" style="margin-bottom:0;">
+              <label for="f-gallery" class="form-label" style="margin:0;" data-demo-i18n="lblGalleryUpload">Gallery फोटो जोडा (कमाल 6)</label>
+              <input id="f-gallery" type="file" accept="image/*" multiple class="file-input">
+              <span id="gallery-count" style="font-size:12.5px;font-weight:700;color:var(--ink-muted);">जोडलेले फोटो: 0/6</span>
+              <div id="gallery-thumb-box" class="thumb-strip"></div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Right: Live Preview Stage -->
+        <div class="preview-stage">
+          <div class="stage-toolbar">
+            <div class="stage-title-wrap">
+              <span style="font-size:13.5px;font-weight:700;color:var(--ink-muted);" data-demo-i18n="previewLabel">Live Preview:</span>
+              <span id="stage-tpl-name" class="stage-tpl-name">Hospital Classic</span>
+            </div>
+            <div class="viewport-toggle" role="group" aria-label="Preview view toggle">
+              <button type="button" id="vp-mobile" class="vp-btn" aria-pressed="true" data-demo-i18n="vpMobile">📱 मोबाईल</button>
+              <button type="button" id="vp-desktop" class="vp-btn" aria-pressed="false" data-demo-i18n="vpDesktop">💻 संगणक</button>
+            </div>
+          </div>
+
+          <div class="want-bar">
+            <div>
+              <strong data-demo-i18n="wantTitle">ही website आवडली का?</strong>
+              <span class="want-sub" data-demo-i18n="wantSub">तुमच्या व्यवसायाचं नाव, template आणि गावासह WhatsApp संदेश तयार होईल.</span>
+            </div>
+            <div class="want-actions">
+              <a id="want-wa-btn" href="https://wa.me/918698615947" target="_blank" rel="noopener" class="btn btn-wa btn-sm" data-demo-i18n="wantBtn">ही website मला हवी आहे</a>
+              <a id="want-enquiry-link" href="index.html#enquiry" class="btn btn-outline btn-sm" data-demo-i18n="enquiryBtn">चौकशी फॉर्मकडे जा</a>
+            </div>
+          </div>
+
+          <div id="demo-toast" class="demo-toast" role="status" aria-live="polite" hidden></div>
+
+          <div class="preview-outer">
+            <div id="preview-device" class="preview-device is-mobile">
+              <div class="demo-watermark-banner" id="demo-banner">
+                <span aria-hidden="true">⚠</span>
+                <span data-demo-i18n="demoBanner">हा फक्त demo आहे</span>
+              </div>
+              <div id="preview-mount"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;align-items:center;">
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <img src="assets/logo-white.svg" alt="ClickGrahak" class="brand-logo-footer" width="180" height="32">
+          <span>© <span id="current-year">2026</span> <span data-i18n="footer.copyright">ClickGrahak. सर्व हक्क राखीव.</span></span>
+          <a href="mailto:kunal.palve10@gmail.com" style="font-size:13.5px;text-decoration:underline;">kunal.palve10@gmail.com</a>
+        </div>
+        <div class="footer-legal-links">
+          <a href="blog/index.html" data-i18n="nav.blog">ब्लॉग</a>
+          <a href="privacy.html" data-i18n="footer.privacy">गोपनीयता धोरण</a>
+          <a href="terms.html" data-i18n="footer.terms">सेवा अटी</a>
+          <a href="refund.html" data-i18n="footer.refund">परतावा धोरण</a>
+          <a href="disclaimer.html" data-i18n="footer.disclaimer">अस्वीकरण</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="sticky-mobile-bar" aria-label="झटपट संपर्क">
+    <a href="tel:+918698615947" class="sticky-btn sticky-call" data-tel-link>📞 कॉल</a>
+    <a href="https://wa.me/918698615947" class="sticky-btn sticky-wa" target="_blank" rel="noopener" id="sticky-want-wa">💬 WhatsApp</a>
+    <a href="index.html#packages" class="sticky-btn sticky-demo">दर पाहा</a>
+  </nav>
+
+  <script src="config.js"></script>
+  <script src="translations.js"></script>
+  <script src="demo-templates.js"></script>
+  <script src="demo.js"></script>
+</body>
+</html>

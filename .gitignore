@@ -1,0 +1,45 @@
+# Environment & secrets (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Dependencies
+node_modules/
+
+# Local verification outputs, screenshots & test files
+_verify/
+verify_output/
+screenshots/
+test-results/
+playwright-report/
+verify-*.png
+v[0-9]-*.png
+*.verify.log
+test-*.html
+tmp-*
+
+# Local agent tooling (kept on disk, excluded from deploy repo)
+.agents/
+skills-lock.json
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp, cache & logs
+*.log
+*.tmp
+.cache/
+__pycache__/
+*.pyc

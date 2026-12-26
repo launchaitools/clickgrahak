@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="omrBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#EBF2F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#omrBg)"/>
+  <rect x="48" y="34" width="544" height="292" rx="16" fill="#FFFFFF" stroke="#D1D9DF" stroke-width="2"/>
+  <rect x="48" y="34" width="544" height="44" rx="16" fill="#1E3A5F"/>
+  <rect x="48" y="60" width="544" height="18" fill="#1E3A5F"/>
+  <text x="72" y="61" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">OMRSheetTool</text>
+  <rect x="454" y="45" width="116" height="22" rx="11" fill="#137A3E"/>
+  <text x="512" y="60" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Printable OMR</text>
+  <!-- Exam badges -->
+  <rect x="74" y="98" width="112" height="34" rx="8" fill="#FFF3EB" stroke="#F6C8A6"/>
+  <text x="130" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#A8430A">MPSC</text>
+  <rect x="200" y="98" width="128" height="34" rx="8" fill="#EDF4FB" stroke="#BDD4EC"/>
+  <text x="264" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#1E3A5F">Police Bharti</text>
+  <rect x="342" y="98" width="106" height="34" rx="8" fill="#ECF7F2" stroke="#BEE0CF"/>
+  <text x="395" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#136A38">CTET</text>
+  <rect x="462" y="98" width="104" height="34" rx="8" fill="#F5F3FF" stroke="#D3CBF5"/>
+  <text x="514" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#4C1D95">NEET</text>
+  <!-- OMR preview columns -->
+  <rect x="74" y="152" width="492" height="150" rx="12" fill="#FAFBFD" stroke="#DCE3EA"/>
+  <!-- Left col bubbles -->
+  <g fill="none" stroke="#1E3A5F" stroke-width="1.8">
+    <circle cx="132" cy="184" r="8"/><circle cx="164" cy="184" r="8"/><circle cx="196" cy="184" r="8" fill="#1E3A5F"/><circle cx="228" cy="184" r="8"/>
+    <circle cx="132" cy="214" r="8" fill="#1E3A5F"/><circle cx="164" cy="214" r="8"/><circle cx="196" cy="214" r="8"/><circle cx="228" cy="214" r="8"/>
+    <circle cx="132" cy="244" r="8"/><circle cx="164" cy="244" r="8" fill="#1E3A5F"/><circle cx="196" cy="244" r="8"/><circle cx="228" cy="244" r="8"/>
+    <circle cx="132" cy="274" r="8"/><circle cx="164" cy="274" r="8"/><circle cx="196" cy="274" r="8"/><circle cx="228" cy="274" r="8" fill="#1E3A5F"/>
+  </g>
+  <!-- Right col bubbles -->
+  <line x1="316" y1="168" x2="316" y2="288" stroke="#CBD5E1" stroke-dasharray="4 4"/>
+  <g fill="none" stroke="#1E3A5F" stroke-width="1.8">
+    <circle cx="384" cy="184" r="8"/><circle cx="416" cy="184" r="8" fill="#D95D14" stroke="#D95D14"/><circle cx="448" cy="184" r="8"/><circle cx="480" cy="184" r="8"/>
+    <circle cx="384" cy="214" r="8"/><circle cx="416" cy="214" r="8"/><circle cx="448" cy="214" r="8" fill="#1E3A5F"/><circle cx="480" cy="214" r="8"/>
+    <circle cx="384" cy="244" r="8" fill="#1E3A5F"/><circle cx="416" cy="244" r="8"/><circle cx="448" cy="244" r="8"/><circle cx="480" cy="244" r="8"/>
+    <circle cx="384" cy="274" r="8"/><circle cx="416" cy="274" r="8" fill="#1E3A5F"/><circle cx="448" cy="274" r="8"/><circle cx="480" cy="274" r="8"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#64748B">
+    <text x="104" y="188">Q1</text><text x="104" y="218">Q2</text><text x="104" y="248">Q3</text><text x="104" y="278">Q4</text>
+    <text x="352" y="188">Q5</text><text x="352" y="218">Q6</text><text x="352" y="248">Q7</text><text x="352" y="278">Q8</text>
+  </g>
+</svg>

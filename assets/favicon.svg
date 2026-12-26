@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="ClickGrahak Click C logo">
+  <rect width="64" height="64" rx="15" fill="#0b6b3a"/>
+  <path d="M 39.77 20.85 A 15.5 15.5 0 1 0 39.77 43.15" fill="none" stroke="#ffffff" stroke-width="9.2" stroke-linecap="round"/>
+  <path d="M 32.5 26.8 L 36.8 45.2 L 41.6 39.3 L 45.7 46.2 L 49.9 43.7 L 45.7 36.8 L 53.0 34.9 Z" fill="#ffffff" stroke="#ffffff" stroke-width="5.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 32.5 26.8 L 36.8 45.2 L 41.6 39.3 L 45.7 46.2 L 49.9 43.7 L 45.7 36.8 L 53.0 34.9 Z" fill="#ff8a1e" stroke="#ff8a1e" stroke-width="0.6" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="latBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF5F0"/>
+      <stop offset="100%" stop-color="#EEF4F2"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#latBg)"/>
+  <rect x="48" y="36" width="544" height="288" rx="16" fill="#FFFFFF" stroke="#E2D9D2" stroke-width="2"/>
+  <rect x="48" y="36" width="544" height="44" rx="16" fill="#0B3B36"/>
+  <rect x="48" y="62" width="544" height="18" fill="#0B3B36"/>
+  <text x="72" y="63" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">LaunchAITools</text>
+  <!-- Rocket badge -->
+  <rect x="466" y="47" width="104" height="22" rx="11" fill="#F27127"/>
+  <text x="518" y="62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Launch Hub</text>
+  <!-- Left directory cards -->
+  <rect x="74" y="102" width="234" height="196" rx="12" fill="#FAF8F4" stroke="#E3E0D8"/>
+  <text x="92" y="128" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0B3B36">AI Tool Directory</text>
+  <rect x="92" y="144" width="198" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="104" y="156" width="16" height="16" rx="4" fill="#D95D14"/>
+  <rect x="130" y="157" width="102" height="7" rx="3.5" fill="#334E48"/>
+  <rect x="130" y="169" width="66" height="5" rx="2.5" fill="#9AAEA8"/>
+  <rect x="92" y="194" width="198" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="104" y="206" width="16" height="16" rx="4" fill="#0B3B36"/>
+  <rect x="130" y="207" width="118" height="7" rx="3.5" fill="#334E48"/>
+  <rect x="130" y="219" width="76" height="5" rx="2.5" fill="#9AAEA8"/>
+  <rect x="92" y="244" width="198" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="104" y="256" width="16" height="16" rx="4" fill="#137A3E"/>
+  <rect x="130" y="257" width="94" height="7" rx="3.5" fill="#334E48"/>
+  <rect x="130" y="269" width="58" height="5" rx="2.5" fill="#9AAEA8"/>
+  <!-- Right tracking dashboard -->
+  <rect x="328" y="102" width="238" height="196" rx="12" fill="#F0F7F4" stroke="#CBE1D6"/>
+  <text x="348" y="128" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0B3B36">Launch Tracking</text>
+  <!-- Chart bars -->
+  <rect x="352" y="220" width="26" height="48" rx="5" fill="#9FC7B4"/>
+  <rect x="390" y="196" width="26" height="72" rx="5" fill="#5EA484"/>
+  <rect x="428" y="176" width="26" height="92" rx="5" fill="#137A3E"/>
+  <rect x="466" y="156" width="26" height="112" rx="5" fill="#0B3B36"/>
+  <rect x="504" y="142" width="26" height="126" rx="5" fill="#D95D14"/>
+  <line x1="344" y1="268" x2="544" y2="268" stroke="#BDD6CA" stroke-width="2"/>
+</svg>

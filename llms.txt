@@ -1,0 +1,96 @@
+# ClickGrahak
+
+> एक Click, थेट ग्राहक.
+> Business Website • SEO • GEO • WhatsApp
+
+ClickGrahak builds mobile-friendly websites with SEO, GEO and WhatsApp enquiry setups for hospitals, clinics, pharmacies, dairies and shops anywhere in Maharashtra, India. Work is delivered online with Marathi-first support on call and WhatsApp (Hindi and English also available). The owner is based in Bhokardan, Jalna, Maharashtra.
+
+## Contact & Key Pages
+- Home: https://clickgrahak.in/
+- Template Demo Builder (12 ready templates, browser-only photo preview): https://clickgrahak.in/demo.html
+- Privacy Policy: https://clickgrahak.in/privacy.html
+- Call / WhatsApp: +91 8698615947 (https://wa.me/918698615947)
+- Owner base: Bhokardan, Jalna, Maharashtra, India
+- Service area: All of Maharashtra (online delivery)
+- Languages: Marathi (default), Hindi, English
+
+## Core Services
+- Business Website (mobile-friendly sites with name, rates, timings, address and direct Call/WhatsApp)
+- Hospital & Clinic Website (doctor information, qualifications, departments, rate chart, OPD timings, appointment enquiry, WhatsApp)
+- Google Business Profile + Local SEO
+- SEO (search visibility structure for Google — no ranking guarantees)
+- GEO (structured content and schema readiness for ChatGPT, Gemini and Google AI — no ranking guarantees)
+- Simple WhatsApp button (`wa.me`) included free in all plans
+- Optional Paid WhatsApp API Add-On (utility/service messages ONLY — appointment reminder, order update, report ready, payment info)
+- Billing / App Software (GST billing, stock, udhaar, dairy collection workflows)
+- Marathi Support across Maharashtra
+
+## Packages & Pricing (INR)
+- Free Demo: ₹0 (sample preview only; not a permanently free website)
+- Starter Compliance: ₹9,999 (care ₹3,999/yr)
+- Interactive Clinic (Recommended): ₹19,999 (care ₹5,999/yr)
+- Hospital Pro: ₹34,999 (care ₹9,999/yr)
+- Pharmacy Order: ₹12,999 (care ₹4,999/yr)
+- Payment & fee notes: Domain cost is separate at actuals. Government fees are not included. Payment terms: 50% advance / 50% after go-live.
+- No fixed delivery-day guarantee, no guaranteed Google/AI rankings, no guaranteed customer counts.
+
+## WhatsApp API Add-On (Paid Extra, Utility / Service Messages Only)
+- Simple WhatsApp button (`wa.me`): Free in all plans.
+- WhatsApp API Setup: ₹4,999 one-time (number setup, utility template approval assistance, website connection).
+- Message pack: 1,000 utility/service messages = ₹299 prepaid (unused messages do not expire within 12 months).
+- Used for utility/service updates only: appointment reminder, order update, report ready, payment info. No unlimited promise.
+
+## Template Demo Builder (`demo.html`)
+12 templates visitors can preview live in their browser with custom business name, owner/doctor degree, mobile, WhatsApp, address, town, timings, rate rows, theme picker, logo and up to 6 gallery photos:
+- Hospital Classic, Hospital Modern, Clinic Simple, Dental Clinic, Sonography Centre, Pharmacy Order, Dairy Collection, Krishi Seva Shop, General Store, Salon/Beauty, Coaching Class, Restaurant/Hotel.
+- Photos stay strictly inside the visitor's browser (never uploaded to any server).
+
+## Portfolio (Honest Status & Ratings as Provided)
+- KrishiBilling — https://krishibilling.com — Live — GST billing, stock and udhaar for hardware, irrigation and Krishi Seva shops. Rating: Rushi Shejul, 5/5.
+- Majhi Dairy (माझी डेअरी) — Under Development — Dairy collection mobile app + web: collection, rate charts, billing, farmer payments.
+- Hospital Website — Demo — Rate chart, doctor information, appointment enquiry, WhatsApp.
+- AIBusinessTool — https://aibusinesstool.com — Live — Manual submission of AI/SaaS products to 300+ directories with report. Rating: Mayure Pedekar, 5/5.
+- LaunchAITools — https://launchaitools.io — Live — AI tool directory and launch service with dashboard tracking. Rating: Sunita Jadhav, 5/5.
+- SaveMake — https://savemake.app — Live — Bookmark manager with visual boards and cards. Rating: Nitin, 4/5.
+- BubbleSheetGenerator — https://bubblesheetgenerator.com — Live — Printable bubble answer sheets, PDF export, camera grading. Rating: Kiran, 4/5.
+- OMRSheetTool — https://omrsheettool.com/en/ — Live — Free printable OMR sheets for MPSC, Police Bharti, CTET, NEET practice. Rating: Sonali, 3/5.
+
+## Data Privacy Summary
+Enquiry information voluntarily submitted by prospective customers is used only to contact them on call or WhatsApp, stored in the owner's private Google Sheet, and never sold or shared for marketing. Pharmacies, clinics and hospitals must not send prescriptions or patient information through enquiry forms. Photos selected in `demo.html` remain strictly inside the visitor's browser.
+
+## Blog (15 Live Marathi & English Guides — 30 Pages)
+- Index (MR/EN toggle): https://clickgrahak.in/blog/
+
+### Marathi Guides
+- महाराष्ट्रात hospital/clinic ला website सक्तीची आहे का? (2026-12-26) — https://clickgrahak.in/blog/hospital-website-mandatory-maharashtra.html — विधेयक डिसेंबर 2026 मध्ये विधानसभेत संमत झालं आहे, पण अजून लागू झालेलं नाही. डॉक्टरांनी आणि हॉस्पिटलनी काय समजून घ्यावं याची स्पष्ट माहिती.
+- Clinical Establishments Bill 2026: डॉक्टरांनी काय तयारी करावी? (2026-12-26) — https://clickgrahak.in/blog/clinical-establishments-bill-2026-guide.html — विधेयकातील प्रमुख मुद्दे, संभ्रम दूर करणारी माहिती आणि नियम लागू होण्याआधी हॉस्पिटलची कागदपत्रे व डिजिटल माहिती तयार ठेवण्याची चेकलिस्ट.
+- दरपत्रक website वर कसं दाखवावं? मराठी-हिंदी-English नमुना (2026-12-26) — https://clickgrahak.in/blog/hospital-rate-chart-website-format.html — PDF किंवा धुसर फोटोऐवजी मोबाईलवर सहज वाचता येणारे, विभागानुसार आणि मराठी-हिंदी-इंग्रजी नावांसह दरपत्रक कसे मांडावे.
+- Hospital च्या दरपत्रकात कोणत्या सेवा असाव्यात? (2026-12-26) — https://clickgrahak.in/blog/hospital-rate-list-services.html — OPD, वॉर्ड/बेड, लॅब चाचण्या, इमेजिंग आणि आपत्कालीन सेवांची सुटसुटीत यादी जेणेकरून रुग्णाला अचूक अंदाज मिळेल.
+- रुग्णांचे हक्क website वर का दाखवावे? (2026-12-26) — https://clickgrahak.in/blog/patient-rights-website-page.html — रुग्णांचे हक्क, तक्रार निवारण संपर्क आणि डिस्चार्ज माहिती website वर असल्यास नातेवाईकांमधील तणाव आणि गैरसमज कमी होतात.
+- Lab/diagnostic centre साठी website चे फायदे (2026-12-26) — https://clickgrahak.in/blog/diagnostic-lab-website-benefits.html — चाचण्यांचे दर, उपाशीपोटी यायची सूचना, रिपोर्ट वेळ आणि home collection संपर्क ऑनलाईन दिल्यास रुग्णांचा वेळ व फोन कॉल वाचतात.
+- Clinic ची website बनवायला किती खर्च येतो? (2026-12-26) — https://clickgrahak.in/blog/clinic-website-cost-maharashtra.html — साध्या माहितीपर website पासून ते इंटरअॅक्टिव्ह क्लिनिक व मोठ्या हॉस्पिटलपर्यंत नेमका खर्च, वार्षिक देखभाल आणि पेमेंट अटींचा स्पष्ट आढावा.
+- Online appointment system कसं काम करतं? (2026-12-26) — https://clickgrahak.in/blog/online-appointment-system-clinic.html — महागड्या सॉफ्टवेअरशिवाय रुग्ण मोबाईलवरून OPD वेळ कशी विचारू शकतात आणि रिसेप्शनचा फोन ताण कसा कमी होतो.
+- Dental clinic ला जास्त रुग्ण कसे मिळतील? (2026-12-26) — https://clickgrahak.in/blog/dental-clinic-more-patients-online.html — हमखास दावे न करता डेंटल क्लिनिकने स्वच्छ सेवा यादी, अंदाजे दर, Google माहिती आणि WhatsApp चौकशीच्या मदतीने विश्वास कसा निर्माण करावा.
+- Sonography centre ची website: काय असावं? (2026-12-26) — https://clickgrahak.in/blog/sonography-centre-website.html — तपासणीची पूर्वतयारी, वेळ, डॉक्टरची पदवी आणि आवश्यक कायदेशीर दक्षता राखून सोनोग्राफी सेंटरची website कशी असावी याची स्पष्ट मार्गदर्शिका.
+- Doctor ची माहिती website वर कशी दाखवावी? (2026-12-26) — https://clickgrahak.in/blog/doctor-profile-website.html — रुग्णाचा विश्वास वाढवण्यासाठी प्रत्येक डॉक्टरचं प्रोफाईल कार्ड साध्या, अचूक आणि सन्मानजनक पद्धतीने कसं तयार करावं.
+- Hospital website वर emergency बटण का हवं? (2026-12-26) — https://clickgrahak.in/blog/hospital-emergency-button-website.html — घाईच्या परिस्थितीत नातेवाईकांना नंबर शोधायला लागू नये म्हणून ठळक Call व Emergency माहिती बटणाची योग्य मांडणी.
+- Medical store ला WhatsApp order कसं सुरू करावं? (2026-12-26) — https://clickgrahak.in/blog/pharmacy-whatsapp-order.html — महागड्या अ‍ॅपशिवाय ग्राहकांना औषधांची उपलब्धता विचारायला आणि स्थानिक ऑर्डर व्यवस्था नीट सांभाळायला सोपी पद्धत.
+- Pharmacy home delivery ची माहिती online कशी द्यावी? (2026-12-26) — https://clickgrahak.in/blog/pharmacy-home-delivery-online.html — डिलिव्हरी परिसर, वेळा, किमान रक्कम आणि अटी स्पष्ट दिल्यास अनावश्यक गैरसमज आणि लांबून येणाऱ्या चौकशा टळतात.
+- Medical दुकान Google वर कसं दिसेल? (2026-12-26) — https://clickgrahak.in/blog/medical-store-google-visibility.html — नाव, पत्ता, उघडण्याची वेळ, योग्य category आणि स्वच्छ website जोडून Google वर तुमचं मेडिकल दुकान सहज शोधण्याजोगं कसं करावं.
+
+### English Guides
+- Is a Website Mandatory for Hospitals or Clinics in Maharashtra? (2026-12-26) — https://clickgrahak.in/blog/en/hospital-website-mandatory-maharashtra.html — The bill has passed in the Maharashtra Assembly in December 2026, but it is not yet in force. Here is what doctors and hospital owners should know.
+- Clinical Establishments Bill 2026: How Doctors Should Prepare (2026-12-26) — https://clickgrahak.in/blog/en/clinical-establishments-bill-2026-guide.html — Key points from the bill, common myths cleared up, and a practical checklist to organise hospital documents and digital info before rules apply.
+- How to Display a Hospital Rate Chart on a Website (Marathi-Hindi-English Sample) (2026-12-26) — https://clickgrahak.in/blog/en/hospital-rate-chart-website-format.html — Instead of blurry photos or large PDFs, present a mobile-friendly rate chart grouped by department with Marathi, Hindi, and English service names.
+- Which Services Should Be Included in a Hospital Rate List? (2026-12-26) — https://clickgrahak.in/blog/en/hospital-rate-list-services.html — An organised list of OPD, ward/bed, lab test, imaging, and emergency-related services so patients get a clear cost estimate before visiting.
+- Why Should Hospitals Put a Patient Rights Page on Their Website? (2026-12-26) — https://clickgrahak.in/blog/en/patient-rights-website-page.html — Putting patient rights, grievance contact details, and discharge steps online reduces stress and misunderstandings for visiting families.
+- Benefits of a Website for a Lab or Diagnostic Centre (2026-12-26) — https://clickgrahak.in/blog/en/diagnostic-lab-website-benefits.html — Sharing test charges, fasting instructions, report timings, and home collection contact online saves patients' time and cuts repetitive phone calls.
+- How Much Does a Clinic Website Cost in Maharashtra? (2026-12-26) — https://clickgrahak.in/blog/en/clinic-website-cost-maharashtra.html — A clear breakdown of one-time build prices, annual care fees, payment milestones, and separate domain charges from basic clinics to large hospitals.
+- How Does an Online Appointment System Work for a Clinic? (2026-12-26) — https://clickgrahak.in/blog/en/online-appointment-system-clinic.html — How patients can ask for OPD slots from mobile without costly software, helping reduce reception phone congestion.
+- How Can a Dental Clinic Get More Patient Enquiries Online? (2026-12-26) — https://clickgrahak.in/blog/en/dental-clinic-more-patients-online.html — How dental clinics build trust without exaggerated claims—using clear service lists, approximate charges, Google details, and WhatsApp enquiries.
+- What Should a Sonography Centre Website Include? (2026-12-26) — https://clickgrahak.in/blog/en/sonography-centre-website.html — A clear guide covering scan preparation, doctor credentials, visiting hours, and responsible content standards for a sonography centre website.
+- How to display doctor profiles on a hospital website? (2026-12-26) — https://clickgrahak.in/blog/en/doctor-profile-website.html — Build trust with patients by creating simple, accurate, and dignified profile cards for every doctor.
+- Why does a hospital website need an emergency button? (2026-12-26) — https://clickgrahak.in/blog/en/hospital-emergency-button-website.html — Arrange clear Call and Emergency info buttons so worried families never waste time hunting for a number.
+- How to start WhatsApp orders for a medical store? (2026-12-26) — https://clickgrahak.in/blog/en/pharmacy-whatsapp-order.html — Let local customers check medicine availability and manage orders smoothly without an expensive mobile app.
+- How to display pharmacy home delivery details online? (2026-12-26) — https://clickgrahak.in/blog/en/pharmacy-home-delivery-online.html — Prevent misunderstandings and far-off calls by clearly stating delivery zones, timings, charges, and conditions.
+- How can a medical store show up on Google? (2026-12-26) — https://clickgrahak.in/blog/en/medical-store-google-visibility.html — Make your pharmacy easy to find on Google with accurate name, address, timings, category, and a clean website link.

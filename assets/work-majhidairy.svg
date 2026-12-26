@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="mdBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#E7F4EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#mdBg)"/>
+  <circle cx="520" cy="70" r="110" fill="#0B3B36" fill-opacity="0.06"/>
+  <circle cx="110" cy="290" r="90" fill="#D95D14" fill-opacity="0.08"/>
+  <!-- Web dashboard card -->
+  <rect x="52" y="54" width="376" height="252" rx="16" fill="#FFFFFF" stroke="#D3E2DA" stroke-width="2"/>
+  <rect x="52" y="54" width="376" height="42" rx="16" fill="#0B3B36"/>
+  <rect x="52" y="78" width="376" height="18" fill="#0B3B36"/>
+  <text x="76" y="80" font-family="Noto Sans Devanagari, system-ui, sans-serif" font-size="14" font-weight="700" fill="#FAF8F4">Majhi Dairy • Rate Chart</text>
+  <!-- Rate chart grid -->
+  <rect x="74" y="114" width="332" height="36" rx="8" fill="#EEF6F2"/>
+  <text x="90" y="136" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0B3B36">FAT</text>
+  <text x="172" y="136" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0B3B36">SNF</text>
+  <text x="258" y="136" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0B3B36">LITER</text>
+  <text x="342" y="136" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0B3B36">BILL</text>
+  <rect x="86" y="168" width="44" height="10" rx="5" fill="#9BB5AA"/>
+  <rect x="168" y="168" width="44" height="10" rx="5" fill="#9BB5AA"/>
+  <rect x="254" y="168" width="44" height="10" rx="5" fill="#9BB5AA"/>
+  <rect x="336" y="166" width="52" height="14" rx="5" fill="#1D7A49"/>
+  <line x1="74" y1="194" x2="406" y2="194" stroke="#EBF0ED"/>
+  <rect x="86" y="210" width="44" height="10" rx="5" fill="#B8CBC3"/>
+  <rect x="168" y="210" width="44" height="10" rx="5" fill="#B8CBC3"/>
+  <rect x="254" y="210" width="44" height="10" rx="5" fill="#B8CBC3"/>
+  <rect x="336" y="208" width="52" height="14" rx="5" fill="#1D7A49" fill-opacity="0.75"/>
+  <line x1="74" y1="236" x2="406" y2="236" stroke="#EBF0ED"/>
+  <rect x="74" y="254" width="154" height="32" rx="8" fill="#FFF3EB" stroke="#F6CEB2"/>
+  <text x="151" y="274" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#A8430A">Farmer Payments</text>
+  <rect x="244" y="254" width="162" height="32" rx="8" fill="#EFF7F3" stroke="#C6E2D4"/>
+  <text x="325" y="274" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#166039">Milk Collection</text>
+  <!-- Mobile phone frame overlapping right -->
+  <rect x="404" y="34" width="184" height="296" rx="28" fill="#0B3B36" stroke="#FFFFFF" stroke-width="5"/>
+  <rect x="416" y="54" width="160" height="256" rx="20" fill="#FFFFFF"/>
+  <rect x="466" y="61" width="60" height="6" rx="3" fill="#CBD7D2"/>
+  <!-- Milk drop icon -->
+  <circle cx="496" cy="108" r="24" fill="#ECF7F2"/>
+  <path d="M496 90c8 12 13 18 13 24a13 13 0 0 1-26 0c0-6 5-12 13-24z" fill="#0B3B36"/>
+  <path d="M492 114a5 5 0 0 0 5 5" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="444" y="148" width="104" height="10" rx="5" fill="#0B3B36" fill-opacity="0.8"/>
+  <rect x="434" y="174" width="124" height="44" rx="10" fill="#F4F8F6" stroke="#DCE8E2"/>
+  <rect x="446" y="186" width="52" height="7" rx="3.5" fill="#8AA299"/>
+  <rect x="446" y="200" width="96" height="8" rx="4" fill="#1D7A49"/>
+  <rect x="434" y="230" width="124" height="28" rx="8" fill="#D95D14"/>
+  <text x="496" y="248" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Morning / Evening</text>
+  <rect x="456" y="274" width="80" height="20" rx="10" fill="#FEF3C7"/>
+  <text x="496" y="288" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#92400E">In Progress</text>
+</svg>

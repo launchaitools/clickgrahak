@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="hpBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EDF6F9"/>
+      <stop offset="100%" stop-color="#E7F3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#hpBg)"/>
+  <rect x="46" y="34" width="548" height="292" rx="16" fill="#FFFFFF" stroke="#C8DDE0" stroke-width="2"/>
+  <rect x="46" y="34" width="548" height="48" rx="16" fill="#0F4C5C"/>
+  <rect x="46" y="64" width="548" height="18" fill="#0F4C5C"/>
+  <!-- Medical cross icon -->
+  <rect x="68" y="47" width="24" height="24" rx="6" fill="#FFFFFF"/>
+  <path d="M80 52v14M73 59h14" stroke="#D95D14" stroke-width="4" stroke-linecap="round"/>
+  <text x="104" y="63" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Hospital Website • Demo</text>
+  <rect x="466" y="47" width="108" height="24" rx="12" fill="#137A3E"/>
+  <text x="520" y="63" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">WhatsApp</text>
+  <!-- Hero card inside preview -->
+  <rect x="68" y="100" width="290" height="106" rx="12" fill="#F0F7F8" stroke="#D1E4E7"/>
+  <rect x="86" y="118" width="170" height="14" rx="5" fill="#0F4C5C"/>
+  <rect x="86" y="142" width="220" height="9" rx="4.5" fill="#7D99A0"/>
+  <rect x="86" y="159" width="180" height="9" rx="4.5" fill="#A0B5BA"/>
+  <rect x="86" y="177" width="110" height="18" rx="9" fill="#B8460A"/>
+  <!-- Doctor card -->
+  <rect x="376" y="100" width="196" height="106" rx="12" fill="#FFFFFF" stroke="#DCE7E9"/>
+  <circle cx="418" cy="138" r="22" fill="#E3F1F4"/>
+  <circle cx="418" cy="132" r="8" fill="#0F4C5C"/>
+  <path d="M402 153a16 12 0 0 1 32 0" fill="#0F4C5C"/>
+  <text x="452" y="135" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0F4C5C">Doctor Info</text>
+  <rect x="452" y="144" width="96" height="7" rx="3.5" fill="#9BB0B5"/>
+  <rect x="394" y="176" width="160" height="16" rx="8" fill="#E8F5EE"/>
+  <text x="474" y="188" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#136A38">Appointment Booking</text>
+  <!-- Bottom rate chart + OPD -->
+  <rect x="68" y="224" width="504" height="82" rx="12" fill="#FAF8F4" stroke="#E2DFD7"/>
+  <text x="88" y="249" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0B3B36">Rate Chart &amp; Services</text>
+  <rect x="88" y="262" width="144" height="28" rx="6" fill="#FFFFFF" stroke="#D5DFE0"/>
+  <text x="160" y="280" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#2B3A37">OPD Timings</text>
+  <rect x="246" y="262" width="144" height="28" rx="6" fill="#FFFFFF" stroke="#D5DFE0"/>
+  <text x="318" y="280" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#2B3A37">Service Rates</text>
+  <rect x="404" y="262" width="148" height="28" rx="6" fill="#137A3E"/>
+  <text x="478" y="280" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Call / WhatsApp</text>
+</svg>
